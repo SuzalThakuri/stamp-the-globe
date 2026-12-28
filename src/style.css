@@ -1,0 +1,172 @@
+:root {
+  --night: #050b1e; --sea: #0d1c45; --paper: #f4f7fb; --edge: #ccd6e6; --slate: #4b5a78; --gold: #ffcf70; --ink: #2f55d4; --on: #fff;
+  --tall: 'Sofia Sans Extra Condensed Variable', 'Arial Narrow', sans-serif;
+  font: 400 16px/1.5 'Sofia Sans Variable', system-ui, sans-serif; color: var(--paper); background: var(--night);
+}
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html, body { height: 100%; overflow: hidden }
+#globe { position: fixed; inset: 0; touch-action: none }
+h1, h2, h3 { font-family: var(--tall); font-weight: 850; line-height: .92; text-wrap: balance }
+button, input { font: inherit; color: inherit }
+button { cursor: pointer; border: 0; background: none }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px }
+h2:focus { outline: none }
+a { color: inherit }
+.row { display: flex; gap: 10px; flex-wrap: wrap }
+.plain, .solid { min-height: 44px; padding: 8px 16px; border-radius: 4px; font-weight: 650; white-space: nowrap }
+.plain { background: rgb(13 28 69 / .82); box-shadow: inset 0 0 0 1px rgb(244 247 251 / .3) }
+.plain:hover { background: #1c3273 }
+.solid { background: var(--ink); color: var(--on) }
+.solid:hover { filter: brightness(1.12) }
+.solid:disabled { background: var(--edge); color: var(--slate); cursor: default }
+
+/* Perforated paper edge: the one shape used for everything you collect. */
+.stamp {
+  --p: 5px; display: block; padding: calc(var(--p) * 2); background: var(--paper);
+  -webkit-mask: radial-gradient(circle var(--p), #0000 96%, #000) calc(var(--p) * -1.5) calc(var(--p) * -1.5) / calc(var(--p) * 3) calc(var(--p) * 3) round, linear-gradient(#000 0 0) center / calc(100% - var(--p) * 2) calc(100% - var(--p) * 2) no-repeat;
+  mask: radial-gradient(circle var(--p), #0000 96%, #000) calc(var(--p) * -1.5) calc(var(--p) * -1.5) / calc(var(--p) * 3) calc(var(--p) * 3) round, linear-gradient(#000 0 0) center / calc(100% - var(--p) * 2) calc(100% - var(--p) * 2) no-repeat;
+}
+.stamp img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--edge) }
+.stamp.gone img { visibility: hidden }
+
+#loading { position: fixed; inset: 0; display: grid; place-content: center; gap: 14px; justify-items: center; padding: 24px; text-align: center; font: 800 34px/1 var(--tall) }
+progress { appearance: none; width: 240px; height: 6px; border: 0; background: var(--sea) }
+progress::-webkit-progress-bar { background: var(--sea) } progress::-webkit-progress-value { background: var(--gold) } progress::-moz-progress-bar { background: var(--gold) }
+
+#home { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(18px, 3.4vw, 48px); pointer-events: none }
+#home > * > * { pointer-events: auto }
+#home header { max-width: 390px; margin-bottom: auto; pointer-events: none }
+#home header > * { pointer-events: none }
+h1 { font-size: clamp(60px, 9.4vw, 148px); letter-spacing: -.02em; line-height: .8; margin-bottom: 20px; max-width: 3.6em }
+#home header p { font-size: 18px; max-width: 34ch; text-shadow: 0 1px 8px var(--night) }
+#sections { display: grid; grid-template-columns: repeat(7, minmax(0, 168px)); justify-content: center; gap: 12px }
+.section { position: relative; text-align: left; aspect-ratio: 4 / 5; transition: transform .2s cubic-bezier(.2, .8, .3, 1.3) }
+.section:hover, .section:focus-visible { transform: translateY(-12px) rotate(-1.5deg) }
+.section:focus-visible { outline: 0; background: var(--gold) }
+.face { position: relative; display: block; height: 100%; background: var(--ink); color: var(--on); overflow: hidden }
+.face svg { position: absolute; inset: 16% -4% auto; width: 108%; opacity: .5 }
+.worth { position: absolute; top: 4px; left: 8px; font: 850 clamp(32px, 3.6vw, 54px)/1 var(--tall) }
+.name { position: absolute; left: 8px; right: 6px; bottom: 7px; font: 750 clamp(19px, 1.9vw, 27px)/.95 var(--tall) }
+.best { position: absolute; top: 16px; right: 16px; padding: 2px 7px; border: 2px solid var(--on); border-radius: 50px; color: var(--on); font-size: 13px; font-weight: 700; rotate: 8deg }
+.home-extras { display: flex; justify-content: center; align-items: center; gap: 22px; padding-top: 18px }
+#zoom { position: fixed; top: 84px; right: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px }
+#zoom button:not(#recentre) { width: 44px; padding: 0; font-size: 24px; line-height: 1 }
+.carded #zoom { visibility: hidden }
+.home-extras small { font-size: 14px; color: #c3cde0; background: rgb(5 11 30 / .6) }
+.check { display: flex; gap: 9px; align-items: center; min-height: 44px; cursor: pointer }
+.check input { width: 20px; height: 20px; accent-color: var(--gold) }
+
+#mute { position: fixed; top: 18px; right: 18px; z-index: 3 }
+#hud { position: fixed; top: 18px; left: 18px; right: 130px; display: flex; align-items: center; gap: 8px 26px; pointer-events: none; font: 750 26px/1 var(--tall); text-shadow: 0 1px 8px var(--night) }
+#hud button { pointer-events: auto; font: 650 16px/1.5 'Sofia Sans Variable', sans-serif; text-shadow: none }
+#hud h2 { font-size: 40px }
+#hud > div { font-variant-numeric: tabular-nums }
+#hud-time.low { color: var(--gold); scale: 1.2 }
+
+#album { position: fixed; left: 18px; top: 84px; bottom: 150px; width: 188px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; align-content: start; overflow-y: auto; padding: 3px; scrollbar-width: thin; scrollbar-color: var(--slate) transparent }
+#album.many { width: 232px; grid-template-columns: repeat(6, 1fr); gap: 4px; grid-auto-rows: 26px }
+#album button { aspect-ratio: 4 / 3; min-height: 0; padding: 0; border: 1.5px dashed rgb(244 247 251 / .38); background: rgb(13 28 69 / .74) }
+#album button:hover { border-color: var(--gold) }
+#album .got, #album .missed { border: 2px solid var(--paper); background: var(--paper) }
+#album .got { animation: stick .3s cubic-bezier(.2, .8, .3, 1.4) }
+#album .missed { opacity: .45; filter: grayscale(.8) }
+#album img { display: block; width: 100%; height: 100%; object-fit: cover }
+@keyframes stick { from { scale: 1.8; rotate: -12deg; opacity: 0 } }
+
+#answer { position: fixed; left: 50%; bottom: max(22px, env(safe-area-inset-bottom)); translate: -50% 0; width: min(660px, calc(100vw - 36px)) }
+#answer label { display: block; font: 750 23px/1 var(--tall); margin-bottom: 8px; text-shadow: 0 1px 8px var(--night) }
+#answer .row { flex-wrap: nowrap }
+#guess { flex: 1; min-width: 0; height: 60px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--paper); color: var(--sea); font: 750 32px/1 var(--tall); caret-color: #d22f4b }
+#answer .plain { min-height: 60px }
+#say { min-height: 26px; padding-top: 6px; font-weight: 600; text-shadow: 0 1px 6px var(--night), 0 0 2px var(--night) }
+
+#drop { position: fixed; right: 18px; bottom: 26px; width: 300px; display: flex; gap: 12px; align-items: flex-start; padding: 12px; text-align: left; background: var(--paper); color: var(--sea); border-radius: 4px }
+#drop .stamp { --p: 3px; flex: 0 0 84px; height: 66px; background: var(--ink) }
+#drop b { display: block; font: 850 26px/.95 var(--tall) }
+#drop i { font-style: normal; font-weight: 750; color: #a3223a; margin-right: 6px }
+#drop small { display: block; line-height: 1.35; margin-top: 3px }
+
+#result { position: fixed; left: 50%; top: 50%; translate: -50% -50%; width: min(500px, calc(100vw - 36px)); padding: 30px; background: var(--paper); color: var(--sea); border-radius: 4px }
+#result h2 { font-size: clamp(46px, 8vw, 70px); margin-bottom: 12px }
+#result p { margin-bottom: 22px }
+#result .solid { background: var(--sea); color: var(--paper) }
+#result .plain { background: none; box-shadow: inset 0 0 0 1.5px var(--sea) } #result .plain:hover { background: var(--edge) }
+
+#card { position: fixed; z-index: 4; top: 0; right: 0; bottom: 0; width: min(460px, 36vw); min-width: 380px; padding: 26px; overflow-y: auto; overscroll-behavior: contain; background: var(--paper); color: var(--sea); animation: slide .35s cubic-bezier(.2, .8, .3, 1) }
+@keyframes slide { from { translate: 60px 0; opacity: 0 } }
+#card h2 { font-size: clamp(44px, 4.6vw, 68px); margin: 16px 0 18px; overflow-wrap: anywhere }
+#card h3 { font-size: 28px; margin: 26px 0 8px }
+#card header { position: relative }
+#card .flag { width: 236px; background: var(--ink) } #card .flag img { aspect-ratio: 4 / 3 }
+#card .close { position: sticky; float: right; top: 0; z-index: 2; min-height: 44px; padding: 8px 14px; border-radius: 4px; background: var(--sea); color: var(--paper); font-weight: 650 }
+.mark { position: absolute; left: 168px; top: 66px; width: 142px; rotate: -14deg; fill: none; stroke: #0b1535; stroke-width: 2.5; mix-blend-mode: multiply; opacity: .85; overflow: visible }
+.mark text { fill: #0b1535; stroke: none; font: 700 14px var(--tall) } .mark .iso { font: 850 25px var(--tall); text-anchor: middle }
+#card small { color: var(--slate); font-size: 14px; overflow-wrap: anywhere }
+#card figure .stamp { background: #fff; filter: none; box-shadow: inset 0 0 0 99px var(--edge) }
+#card figure img { aspect-ratio: 4 / 3; object-position: 50% 12% }
+#card figcaption { padding-top: 8px } #card figcaption > * { display: block; line-height: 1.35 }
+#card figcaption b { font: 800 27px/1 var(--tall); margin-bottom: 3px }
+.status { font-weight: 700 }
+.famous { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 7px }
+.famous li { padding: 5px 12px; background: var(--ink); color: var(--on); font-weight: 650; border-radius: 2px }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px } #card .pair b { font-size: 22px }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 18px; margin-top: 20px } dt { color: var(--slate) } dd { font-weight: 600 }
+.near { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 22px }
+.near button { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 5px 12px 5px 6px; background: var(--edge); border-radius: 2px; font-weight: 600 } .near button:hover { background: #b5c3da }
+.near img { width: 32px; aspect-ratio: 4 / 3 }
+.carded #mute, .carded #answer { visibility: hidden }
+
+#tip { position: fixed; left: 0; top: 0; z-index: 5; padding: 4px 10px; background: var(--paper); color: var(--sea); font: 750 21px/1.1 var(--tall); border-radius: 2px; pointer-events: none }
+@media (hover: none) { #tip { display: none } }
+
+@media (max-height: 760px) and (min-width: 761px) { h1 { font-size: 88px } #sections { grid-template-columns: repeat(7, minmax(0, 132px)) } }
+@media (max-width: 760px) {
+  #home { padding: 18px } h1 { font-size: 66px; margin-bottom: 12px } #home header p { font-size: 16px; max-width: 30ch }
+  #sections { display: flex; justify-content: flex-start; overflow-x: auto; margin: 0 -18px; padding: 16px 18px 4px; scroll-snap-type: x proximity }
+  .section { flex: 0 0 132px; scroll-snap-align: center } .worth { font-size: 42px } .name { font-size: 23px }
+  .home-extras { flex-wrap: wrap; gap: 4px 18px; padding-top: 10px }
+  #hud { top: 10px; left: 10px; right: 118px; flex-wrap: wrap; font-size: 22px; gap: 6px 14px } #hud h2 { font-size: 27px; flex: 1 1 50% }
+  #mute { top: 10px; right: 10px } [data-mode=home] #mute { top: auto; bottom: 12px; right: 12px; display: none }
+  #zoom { display: none }
+  #album, #album.many { top: auto; left: 0; right: 0; bottom: 172px; width: auto; display: flex; overflow-x: auto; padding: 4px 12px } #album button { flex: 0 0 44px; height: 33px }
+  [data-mode=done] #album { bottom: 16px }
+  #answer .row { flex-wrap: wrap } #guess { flex-basis: 100%; height: 52px } #answer .plain { min-height: 44px; flex: 1 } #answer label { display: none } #answer { bottom: 10px }
+  #drop { right: 10px; left: 10px; width: auto; top: 112px; bottom: auto } #drop small { display: none }
+  #card { top: 46%; left: 0; width: 100%; min-width: 0; padding: 18px } #card .flag { width: 180px } .mark { left: 126px; top: 40px; width: 118px } #card h2 { font-size: 48px }
+  @keyframes slide { from { translate: 0 80px; opacity: 0 } }
+}
+/* Panels, messages and small screens */
+.face svg { opacity: .25 }
+#result :focus-visible, #card :focus-visible { outline-color: var(--sea) }
+#say:not(:empty) { width: fit-content; max-width: 100%; margin-top: 6px; padding: 5px 10px; background: rgb(5 11 30 / .82); border-radius: 4px; text-shadow: none }
+#answer { display: flex; flex-direction: column } #say { order: -1; min-height: 0; padding: 0 } #say:not(:empty) { margin: 0 0 10px }
+@media (min-width: 761px) { #hud-count, #hud-time, #hud-score { padding: 6px 10px; background: rgb(5 11 30 / .72); border-radius: 4px; text-shadow: none } #hud { column-gap: 10px } }
+#album { width: 226px; padding: 7px; grid-auto-rows: 40px } #album button { aspect-ratio: auto } #album.many { width: 262px; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 36px } #album.many button { min-height: 0; font-size: 14px }
+#album button:focus-visible { outline-offset: 1px }
+.near button { min-height: 44px }
+#play:has(+ #result:not([hidden])) #zoom { visibility: hidden }
+@media (max-aspect-ratio: 1/1) { #result { top: auto; bottom: 24px; translate: -50% 0 } }
+@media (min-width: 761px) and (min-aspect-ratio: 1/1) { #result { left: auto; right: 5vw; translate: 0 -50%; width: min(440px, 44vw) } }
+@media (min-width: 761px) and (max-width: 1320px) { #drop { bottom: 170px } }
+@media (max-width: 760px) {
+  #album, #album.many { width: auto; top: 92px; bottom: auto; padding: 7px 12px } [data-mode=done] #album { bottom: auto } #album button { height: 40px; flex-basis: 52px }
+  #drop { top: 156px } #result { top: auto; bottom: 18px; translate: -50% 0; padding: 22px }
+}
+@media (max-height: 500px) {
+  #home { padding: 14px 18px } h1 { font-size: 44px; max-width: none; margin-bottom: 8px; line-height: .9 } #home header { max-width: 62vw } #home header p { font-size: 15px; line-height: 1.35; max-width: 46ch }
+  #sections { grid-template-columns: repeat(7, minmax(0, 104px)); padding: 0 } .home-extras { padding-top: 6px; flex-wrap: nowrap }
+  .worth { font-size: 30px } .name { font-size: 18px }
+  #answer label { display: none } #guess, #answer .plain { height: 48px; min-height: 48px } #answer { bottom: 10px }
+  #album { bottom: 76px; width: 188px; grid-auto-rows: 32px } #drop { right: 130px; bottom: 76px } #drop small { display: none } #result { padding: 18px } #result h2 { font-size: 44px }
+}
+#prize:not(:empty) { position: relative; width: 120px; margin: 0 0 16px } #prize .section { aspect-ratio: 4/5; --p: 4px } #prize .mark { left: 74px; top: 40px; width: 112px }
+#album { counter-reset: s } #album button { counter-increment: s; color: #c3cde0; font: 750 18px/1 var(--tall) } #album button:empty::before { content: counter(s) }
+#prize .stamp { background: var(--edge) } @media (max-height: 500px) { #prize { display: none } }
+#back { position: fixed; left: 50%; bottom: 18px; translate: -50% 0 } .carded #back { visibility: hidden }
+#guess::placeholder { color: var(--slate); opacity: 1 }
+#say { overflow-wrap: anywhere }
+#say.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip-path: inset(50%) }
+#card figure .stamp.gone { background: var(--edge) }
+.best.full { outline: 1.5px solid var(--on); outline-offset: 2px }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } }

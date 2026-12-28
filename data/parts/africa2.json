@@ -1,0 +1,758 @@
+{
+ "MA": {
+  "aliases": [
+   "maroc",
+   "al maghrib",
+   "kingdom of morocco",
+   "morroco"
+  ],
+  "animal": {
+   "name": "Barbary lion",
+   "wiki": "Barbary lion",
+   "status": "traditional",
+   "note": "This Atlas Mountains lion is now extinct in the wild but still inspires the Atlas Lions football team."
+  },
+  "famous": [
+   "Colourful souks",
+   "Blue city of Chefchaouen",
+   "Atlas Mountains",
+   "Mint tea"
+  ],
+  "landmark": {
+   "name": "Hassan II Mosque",
+   "wiki": "Hassan II Mosque"
+  },
+  "dish": {
+   "name": "Tagine",
+   "wiki": "Tagine"
+  },
+  "fact": "Al-Qarawiyyin in Fez, founded in 859, is often called the world's oldest continuously operating university.",
+  "hint": "Sahara dunes, snowy Atlas peaks and tiled palaces, just across the water from Spain."
+ },
+ "MG": {
+  "aliases": [
+   "malagasy republic",
+   "madagasikara"
+  ],
+  "animal": {
+   "name": "Ring-tailed lemur",
+   "wiki": "Ring-tailed lemur",
+   "status": "traditional",
+   "note": "Lemurs are native only to this island; the zebu is the animal shown on the national emblem."
+  },
+  "famous": [
+   "Lemurs",
+   "Baobab trees",
+   "Vanilla",
+   "Chameleons"
+  ],
+  "landmark": {
+   "name": "Avenue of the Baobabs",
+   "wiki": "Avenue of the Baobabs"
+  },
+  "dish": {
+   "name": "Romazava",
+   "wiki": "Romazava"
+  },
+  "fact": "About half of all the world's chameleon species live on this one island.",
+  "hint": "A giant island where lemurs leap and baobabs look planted upside down."
+ },
+ "ML": {
+  "aliases": [
+   "republic of mali",
+   "french sudan"
+  ],
+  "animal": {
+   "name": "African bush elephant",
+   "wiki": "African bush elephant",
+   "status": "associated",
+   "note": "No confirmed national animal; the Gourma region is known for its rare desert elephants."
+  },
+  "famous": [
+   "Historic Timbuktu",
+   "Mud-brick mosques",
+   "Desert blues music",
+   "Mansa Musa's golden empire"
+  ],
+  "landmark": {
+   "name": "Great Mosque of Djenné",
+   "wiki": "Great Mosque of Djenné"
+  },
+  "dish": {
+   "name": "Maafe (peanut stew)",
+   "wiki": "Peanut stew"
+  },
+  "fact": "The Great Mosque of Djenné, the world's largest mud-brick building, is replastered by townspeople at a yearly festival.",
+  "hint": "Home of Timbuktu, desert blues and the gold-rich emperor Mansa Musa."
+ },
+ "MZ": {
+  "aliases": [
+   "moçambique",
+   "mocambique",
+   "portuguese east africa"
+  ],
+  "animal": {
+   "name": "African elephant",
+   "wiki": "African bush elephant",
+   "status": "traditional",
+   "note": "Widely listed as the national animal; herds are recovering in Gorongosa National Park."
+  },
+  "famous": [
+   "Bazaruto's turquoise lagoons",
+   "Giant prawns",
+   "Marrabenta music",
+   "Gorongosa National Park"
+  ],
+  "landmark": {
+   "name": "Island of Mozambique",
+   "wiki": "Island of Mozambique"
+  },
+  "dish": {
+   "name": "Matapa",
+   "wiki": "Matapa"
+  },
+  "fact": "In 1995 it became the first country to join the Commonwealth without a past constitutional link to Britain.",
+  "hint": "Portuguese-speaking Indian Ocean coast, famous for prawns and peri-peri."
+ },
+ "MR": {
+  "aliases": [
+   "mauritanie",
+   "islamic republic of mauritania"
+  ],
+  "animal": {
+   "name": "Mediterranean monk seal",
+   "wiki": "Mediterranean monk seal",
+   "status": "associated",
+   "note": "No confirmed national animal; the largest colony of this rare seal lives around Cabo Blanco."
+  },
+  "famous": [
+   "Eye of the Sahara",
+   "Very long iron ore trains",
+   "Ancient libraries of Chinguetti",
+   "Banc d'Arguin birdlife"
+  ],
+  "landmark": {
+   "name": "Richat Structure",
+   "wiki": "Richat Structure"
+  },
+  "dish": {
+   "name": "Thieboudienne",
+   "wiki": "Thieboudienne"
+  },
+  "fact": "Its iron ore trains can stretch about 2.5 km, making them among the longest in the world.",
+  "hint": "One of the longest trains on Earth crosses this land, home of the Eye of the Sahara."
+ },
+ "MU": {
+  "aliases": [
+   "maurice",
+   "ile maurice",
+   "île maurice"
+  ],
+  "animal": {
+   "name": "Dodo",
+   "wiki": "Dodo",
+   "status": "traditional",
+   "note": "The extinct flightless bird lived only on this island and appears on the national coat of arms."
+  },
+  "famous": [
+   "The dodo",
+   "Coral lagoons",
+   "Seven Coloured Earths",
+   "Sega music and dance"
+  ],
+  "landmark": {
+   "name": "Le Morne Brabant",
+   "wiki": "Le Morne Brabant"
+  },
+  "dish": {
+   "name": "Dholl puri",
+   "wiki": "Mauritian cuisine"
+  },
+  "fact": "In 1847 it became the first British colony to issue postage stamps; the rarest are now worth millions.",
+  "hint": "Tropical island that was the only home of a famous extinct flightless bird."
+ },
+ "MW": {
+  "aliases": [
+   "nyasaland"
+  ],
+  "animal": {
+   "name": "African fish eagle",
+   "wiki": "African fish eagle",
+   "status": "traditional",
+   "note": "The national bird; it appears on the coat of arms and fishes along the great lake."
+  },
+  "famous": [
+   "Lake Malawi",
+   "Colourful cichlid fish",
+   "Mount Mulanje",
+   "Friendly warm welcome"
+  ],
+  "landmark": {
+   "name": "Cape Maclear, Lake Malawi",
+   "wiki": "Cape Maclear"
+  },
+  "dish": {
+   "name": "Nsima",
+   "wiki": "Ugali"
+  },
+  "fact": "Its great lake is home to more species of fish than any other lake on Earth.",
+  "hint": "The 'Warm Heart of Africa', beside a lake packed with colourful cichlids."
+ },
+ "NA": {
+  "aliases": [
+   "south west africa",
+   "south-west africa"
+  ],
+  "animal": {
+   "name": "Oryx (gemsbok)",
+   "wiki": "Gemsbok",
+   "status": "traditional",
+   "note": "Two of these desert antelopes hold up the shield on the national coat of arms."
+  },
+  "famous": [
+   "Towering red sand dunes",
+   "Skeleton Coast",
+   "Etosha wildlife",
+   "Dark starry skies"
+  ],
+  "landmark": {
+   "name": "Sossusvlei",
+   "wiki": "Sossusvlei"
+  },
+  "dish": {
+   "name": "Potjiekos",
+   "wiki": "Potjiekos"
+  },
+  "fact": "The Namib is often called the world's oldest desert, having been dry for at least 55 million years.",
+  "hint": "Giant red dunes meet a foggy coast scattered with shipwrecks."
+ },
+ "NE": {
+  "aliases": [
+   "republic of niger",
+   "republic of the niger"
+  ],
+  "animal": {
+   "name": "Dama gazelle",
+   "wiki": "Dama gazelle",
+   "status": "traditional",
+   "note": "Known locally as ménas, it gives the national football team its nickname and badge."
+  },
+  "famous": [
+   "Agadez's mud-brick minaret",
+   "Aïr Mountains",
+   "Tuareg silver jewellery",
+   "Dinosaur fossils"
+  ],
+  "landmark": {
+   "name": "Agadez Mosque",
+   "wiki": "Agadez Mosque"
+  },
+  "dish": {
+   "name": "Kilishi",
+   "wiki": "Kilishi"
+  },
+  "fact": "The lone Tree of Ténéré here was once considered the most isolated tree on Earth.",
+  "hint": "Landlocked Sahara nation of Tuareg silver, dinosaur fossils and the Aïr Mountains."
+ },
+ "NG": {
+  "aliases": [
+   "naija",
+   "federal republic of nigeria"
+  ],
+  "animal": {
+   "name": "Eagle",
+   "wiki": "Eagle",
+   "status": "traditional",
+   "note": "A red eagle tops the coat of arms; the black crowned crane is listed as national bird."
+  },
+  "famous": [
+   "Nollywood films",
+   "Afrobeats music",
+   "Jollof rice",
+   "Benin Bronzes"
+  ],
+  "landmark": {
+   "name": "Zuma Rock",
+   "wiki": "Zuma Rock"
+  },
+  "dish": {
+   "name": "Jollof rice",
+   "wiki": "Jollof rice"
+  },
+  "fact": "Nollywood is one of the world's largest film industries by number of films made each year.",
+  "hint": "Africa's most populous country, home of Afrobeats and Nollywood."
+ },
+ "RW": {
+  "aliases": [
+   "ruanda"
+  ],
+  "animal": {
+   "name": "Leopard",
+   "wiki": "Leopard",
+   "status": "traditional",
+   "note": "Commonly listed as the national animal; leopards live in Akagera National Park."
+  },
+  "famous": [
+   "Mountain gorillas",
+   "Thousand green hills",
+   "Very clean streets",
+   "Imigongo art"
+  ],
+  "landmark": {
+   "name": "Mount Bisoke",
+   "wiki": "Mount Bisoke"
+  },
+  "dish": {
+   "name": "Isombe",
+   "wiki": "Isombe"
+  },
+  "fact": "It banned plastic bags in 2008, one of the first countries in the world to do so.",
+  "hint": "The 'Land of a Thousand Hills', where trekkers meet mountain gorillas."
+ },
+ "SD": {
+  "aliases": [
+   "north sudan",
+   "republic of the sudan"
+  ],
+  "animal": {
+   "name": "Secretarybird",
+   "wiki": "Secretarybird",
+   "status": "official",
+   "note": "This long-legged, snake-stomping bird of prey is the national emblem."
+  },
+  "famous": [
+   "Pyramids of Meroë",
+   "Meeting of the two Niles",
+   "Ancient Kingdom of Kush",
+   "Red Sea coral reefs"
+  ],
+  "landmark": {
+   "name": "Pyramids of Meroë",
+   "wiki": "Pyramids of Meroë"
+  },
+  "dish": {
+   "name": "Ful medames",
+   "wiki": "Ful medames"
+  },
+  "fact": "It has more ancient pyramids than Egypt: over 200 of them, built by the rulers of Kush.",
+  "hint": "The Blue and White Nile meet in this land with more pyramids than Egypt."
+ },
+ "SN": {
+  "aliases": [
+   "sénégal"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "A golden lion stands on the coat of arms, and the football team are the Lions of Teranga."
+  },
+  "famous": [
+   "Teranga hospitality",
+   "Lake Retba, the pink lake",
+   "Mbalax music",
+   "Colourful wrestling festivals"
+  ],
+  "landmark": {
+   "name": "African Renaissance Monument",
+   "wiki": "African Renaissance Monument"
+  },
+  "dish": {
+   "name": "Thieboudienne",
+   "wiki": "Thieboudienne"
+  },
+  "fact": "Its African Renaissance Monument, about 49 m tall, is taller than the Statue of Liberty without her pedestal.",
+  "hint": "Mainland Africa's westernmost point, known for teranga and a pink lake."
+ },
+ "SL": {
+  "aliases": [
+   "salone"
+  ],
+  "animal": {
+   "name": "Western chimpanzee",
+   "wiki": "Western chimpanzee",
+   "status": "official",
+   "note": "Declared the national animal by the government in 2019 to help protect it."
+  },
+  "famous": [
+   "White sand beaches",
+   "Diamonds",
+   "Tacugama chimp sanctuary",
+   "Tiwai Island wildlife"
+  ],
+  "landmark": {
+   "name": "Tiwai Island",
+   "wiki": "Tiwai Island"
+  },
+  "dish": {
+   "name": "Cassava leaf stew",
+   "wiki": "Saka saka"
+  },
+  "fact": "The Star of this country, found in 1972, weighed 968.9 carats: one of the largest gem diamonds ever found.",
+  "hint": "Its name means 'Lion Mountains', but its national animal is a chimpanzee."
+ },
+ "SO": {
+  "aliases": [
+   "soomaaliya",
+   "federal republic of somalia"
+  ],
+  "animal": {
+   "name": "Leopard",
+   "wiki": "Leopard",
+   "status": "traditional",
+   "note": "Two leopards support the shield on the national coat of arms."
+  },
+  "famous": [
+   "Huge camel herds",
+   "Oral poetry",
+   "Frankincense",
+   "Longest mainland African coast"
+  ],
+  "landmark": {
+   "name": "Lido Beach, Mogadishu",
+   "wiki": "Mogadishu"
+  },
+  "dish": {
+   "name": "Canjeero",
+   "wiki": "Lahoh"
+  },
+  "fact": "It has the longest coastline of any country on mainland Africa, more than 3,000 km.",
+  "hint": "The 'Nation of Poets' on the tip of the Horn of Africa."
+ },
+ "SS": {
+  "aliases": [
+   "s sudan",
+   "republic of south sudan"
+  ],
+  "animal": {
+   "name": "African fish eagle",
+   "wiki": "African fish eagle",
+   "status": "official",
+   "note": "The national bird; it spreads its wings across the national coat of arms."
+  },
+  "famous": [
+   "White Nile",
+   "The vast Sudd wetland",
+   "Great antelope migration",
+   "Dinka cattle culture"
+  ],
+  "landmark": {
+   "name": "White Nile at Juba",
+   "wiki": "White Nile"
+  },
+  "dish": {
+   "name": "Kisra",
+   "wiki": "Kisra"
+  },
+  "fact": "It became the United Nations' newest member state in July 2011, and still is.",
+  "hint": "Joined the UN in 2011; a giant swamp on the White Nile spreads across it."
+ },
+ "ST": {
+  "aliases": [
+   "sao tome",
+   "são tomé",
+   "sao tome and principe",
+   "sao tome & principe",
+   "são tomé & príncipe"
+  ],
+  "animal": {
+   "name": "Grey parrot",
+   "wiki": "Grey parrot",
+   "status": "traditional",
+   "note": "It supports the shield on the coat of arms, opposite a falcon."
+  },
+  "famous": [
+   "Fine cocoa and chocolate",
+   "Pico Cão Grande's rock tower",
+   "Rainforest birds",
+   "Straddling the Equator"
+  ],
+  "landmark": {
+   "name": "Pico Cão Grande",
+   "wiki": "Pico Cão Grande"
+  },
+  "dish": {
+   "name": "Calulu",
+   "wiki": "Calulu"
+  },
+  "fact": "A 1919 solar eclipse observed on Príncipe helped confirm Einstein's general theory of relativity.",
+  "hint": "Two chocolate-growing volcanic islands near the Equator in the Gulf of Guinea."
+ },
+ "SZ": {
+  "aliases": [
+   "swaziland",
+   "kingdom of eswatini"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "On the coat of arms the lion represents the king and the elephant the queen mother."
+  },
+  "famous": [
+   "Umhlanga Reed Dance",
+   "Sibebe granite dome",
+   "Rhinos at Hlane Royal Park",
+   "Handmade candles"
+  ],
+  "landmark": {
+   "name": "Sibebe",
+   "wiki": "Sibebe"
+  },
+  "dish": {
+   "name": "Emasi (soured milk)",
+   "wiki": "Amasi"
+  },
+  "fact": "Ngwenya Mine here is one of the world's oldest known mines: ochre was dug there some 43,000 years ago.",
+  "hint": "Small southern African kingdom that changed its English name in 2018."
+ },
+ "SC": {
+  "aliases": [
+   "seychelle islands",
+   "the seychelles"
+  ],
+  "animal": {
+   "name": "Aldabra giant tortoise",
+   "wiki": "Aldabra giant tortoise",
+   "status": "traditional",
+   "note": "It appears on the coat of arms; the Seychelles black parrot is the national bird."
+  },
+  "famous": [
+   "Granite boulder beaches",
+   "Coco de mer palms",
+   "Giant tortoises",
+   "Coral atolls"
+  ],
+  "landmark": {
+   "name": "Anse Source d'Argent",
+   "wiki": "Anse Source d'Argent"
+  },
+  "dish": {
+   "name": "Shark chutney",
+   "wiki": "Shark chutney"
+  },
+  "fact": "Its coco de mer palm grows the largest seed of any plant, weighing up to about 25 kg.",
+  "hint": "Granite-boulder beaches and the world's heaviest seed, in the Indian Ocean."
+ },
+ "TD": {
+  "aliases": [
+   "tchad"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "A lion and a goat support the coat of arms, standing for the south and north."
+  },
+  "famous": [
+   "Ennedi rock arches",
+   "Lake Chad",
+   "Zakouma's elephant herds",
+   "Ounianga desert lakes"
+  ],
+  "landmark": {
+   "name": "Aloba Arch",
+   "wiki": "Aloba Arch"
+  },
+  "dish": {
+   "name": "Karkanji (hibiscus tea)",
+   "wiki": "Hibiscus tea"
+  },
+  "fact": "Toumaï, a skull about 7 million years old found here in 2001, may belong to the oldest known human relative.",
+  "hint": "Named after a shrinking lake, with giant sandstone arches in its desert."
+ },
+ "TG": {
+  "aliases": [
+   "togolese republic",
+   "togoland"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "Two red lions holding bows stand on the national coat of arms."
+  },
+  "famous": [
+   "Mud tower-houses of Koutammakou",
+   "Palm-lined beaches",
+   "Evala wrestling festival",
+   "Coffee and cocoa hills"
+  ],
+  "landmark": {
+   "name": "Koutammakou",
+   "wiki": "Koutammakou"
+  },
+  "dish": {
+   "name": "Fufu",
+   "wiki": "Fufu"
+  },
+  "fact": "Its capital sits right on an international border, so you can walk from the city into Ghana.",
+  "hint": "A slim strip of West Africa between Ghana and Benin."
+ },
+ "TN": {
+  "aliases": [
+   "tunisie"
+  ],
+  "animal": {
+   "name": "Fennec fox",
+   "wiki": "Fennec fox",
+   "status": "associated",
+   "note": "No confirmed national animal; a fennec named Labib is the country's environmental mascot."
+  },
+  "famous": [
+   "Ancient Carthage",
+   "Star Wars desert sets",
+   "Blue-and-white Sidi Bou Said",
+   "Olive oil"
+  ],
+  "landmark": {
+   "name": "Amphitheatre of El Jem",
+   "wiki": "Amphitheatre of El Jem"
+  },
+  "dish": {
+   "name": "Brik",
+   "wiki": "Brik"
+  },
+  "fact": "Star Wars planet Tatooine borrowed its name from Tataouine, a town in this country's south.",
+  "hint": "Ancient Carthage stood here, and Star Wars borrowed a town's name."
+ },
+ "TZ": {
+  "aliases": [
+   "tanganyika",
+   "united republic of tanzania"
+  ],
+  "animal": {
+   "name": "Giraffe",
+   "wiki": "Masai giraffe",
+   "status": "traditional",
+   "note": "Widely recognised as the national animal, and protected by law from hunting."
+  },
+  "famous": [
+   "Serengeti migration",
+   "Mount Kilimanjaro",
+   "Zanzibar's spice islands",
+   "Ngorongoro Crater"
+  ],
+  "landmark": {
+   "name": "Mount Kilimanjaro",
+   "wiki": "Mount Kilimanjaro"
+  },
+  "dish": {
+   "name": "Ugali",
+   "wiki": "Ugali"
+  },
+  "fact": "Kilimanjaro, Africa's highest peak at 5,895 m, is the tallest free-standing mountain above sea level.",
+  "hint": "Climb Africa's highest peak, then watch the wildebeest migration."
+ },
+ "UG": {
+  "aliases": [],
+  "animal": {
+   "name": "Grey crowned crane",
+   "wiki": "Grey crowned crane",
+   "status": "official",
+   "note": "The national bird; it stands at the centre of the flag and on the coat of arms."
+  },
+  "famous": [
+   "Mountain gorillas",
+   "Source of the White Nile",
+   "Murchison Falls",
+   "Rolex egg-and-chapati wraps"
+  ],
+  "landmark": {
+   "name": "Murchison Falls",
+   "wiki": "Murchison Falls"
+  },
+  "dish": {
+   "name": "Rolex",
+   "wiki": "Rolex (food)"
+  },
+  "fact": "About half of the world's mountain gorillas live here, most of them in Bwindi Impenetrable Forest.",
+  "hint": "The 'Pearl of Africa', with gorillas in an 'Impenetrable Forest'."
+ },
+ "ZA": {
+  "aliases": [
+   "rsa",
+   "mzansi",
+   "suid-afrika",
+   "republic of south africa"
+  ],
+  "animal": {
+   "name": "Springbok",
+   "wiki": "Springbok",
+   "status": "official",
+   "note": "The government lists this leaping antelope as national animal; the rugby team shares its name."
+  },
+  "famous": [
+   "Table Mountain",
+   "Kruger safaris",
+   "Nelson Mandela",
+   "Springbok rugby"
+  ],
+  "landmark": {
+   "name": "Table Mountain",
+   "wiki": "Table Mountain"
+  },
+  "dish": {
+   "name": "Bunny chow",
+   "wiki": "Bunny chow"
+  },
+  "fact": "It has three capital cities: Pretoria, Cape Town and Bloemfontein.",
+  "hint": "The 'Rainbow Nation', where a flat-topped mountain overlooks two-ocean country."
+ },
+ "ZM": {
+  "aliases": [
+   "northern rhodesia"
+  ],
+  "animal": {
+   "name": "African fish eagle",
+   "wiki": "African fish eagle",
+   "status": "official",
+   "note": "The national bird; it flies in the corner of the national flag."
+  },
+  "famous": [
+   "Victoria Falls",
+   "Walking safaris",
+   "Copper mining",
+   "Lower Zambezi canoeing"
+  ],
+  "landmark": {
+   "name": "Victoria Falls",
+   "wiki": "Victoria Falls"
+  },
+  "dish": {
+   "name": "Nshima",
+   "wiki": "Ugali"
+  },
+  "fact": "Around 10 million fruit bats gather in Kasanka National Park each year, one of the biggest mammal gatherings.",
+  "hint": "Copper-rich land with a fish eagle on its flag and 'The Smoke That Thunders'."
+ },
+ "ZW": {
+  "aliases": [
+   "rhodesia",
+   "southern rhodesia",
+   "zim"
+  ],
+  "animal": {
+   "name": "Sable antelope",
+   "wiki": "Sable antelope",
+   "status": "traditional",
+   "note": "This curved-horned antelope is widely listed as national animal; the fish eagle is national bird."
+  },
+  "famous": [
+   "Great stone ruins",
+   "Victoria Falls",
+   "Shona stone sculpture",
+   "Hwange's elephants"
+  ],
+  "landmark": {
+   "name": "Great Zimbabwe",
+   "wiki": "Great Zimbabwe"
+  },
+  "dish": {
+   "name": "Sadza",
+   "wiki": "Ugali"
+  },
+  "fact": "Its name comes from a Shona phrase usually translated as 'houses of stone'.",
+  "hint": "Named after a medieval stone city; a carved stone bird is on its flag."
+ }
+}

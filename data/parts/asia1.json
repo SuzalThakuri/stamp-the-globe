@@ -1,0 +1,674 @@
+{
+ "AF": {
+  "aliases": [
+   "islamic emirate of afghanistan"
+  ],
+  "animal": {
+   "name": "Snow leopard",
+   "wiki": "Snow leopard",
+   "status": "traditional",
+   "note": "Widely listed as the national animal, it roams the high Wakhan and Hindu Kush mountains."
+  },
+  "famous": [
+   "Lapis lazuli",
+   "Handwoven carpets",
+   "Band-e Amir lakes",
+   "Saffron"
+  ],
+  "landmark": {
+   "name": "Band-e Amir",
+   "wiki": "Band-e Amir National Park"
+  },
+  "dish": {
+   "name": "Kabuli palaw",
+   "wiki": "Kabuli pulao"
+  },
+  "fact": "Some of the world's oldest known oil paintings, from around 650 CE, were found in caves at Bamiyan.",
+  "hint": "Hindu Kush peaks, brilliant blue lapis lazuli and a chain of deep blue lakes."
+ },
+ "AE": {
+  "aliases": [
+   "uae",
+   "emirates",
+   "the emirates"
+  ],
+  "animal": {
+   "name": "Arabian oryx",
+   "wiki": "Arabian oryx",
+   "status": "traditional",
+   "note": "This white desert antelope was saved from extinction by captive breeding and reintroduction."
+  },
+  "famous": [
+   "Burj Khalifa",
+   "Palm Jumeirah",
+   "Falconry",
+   "Desert safaris"
+  ],
+  "landmark": {
+   "name": "Burj Khalifa",
+   "wiki": "Burj Khalifa"
+  },
+  "dish": {
+   "name": "Luqaimat",
+   "wiki": "Lokma"
+  },
+  "fact": "In 2021 its Hope probe became the first Arab mission to reach Mars.",
+  "hint": "Seven states joined together, with the world's tallest tower."
+ },
+ "AM": {
+  "aliases": [
+   "hayastan"
+  ],
+  "animal": {
+   "name": "Armenian mouflon",
+   "wiki": "Armenian mouflon",
+   "status": "associated",
+   "note": "No national animal is declared; this wild mountain sheep is an iconic native species."
+  },
+  "famous": [
+   "Ancient monasteries",
+   "Carved khachkar stones",
+   "Apricots",
+   "Chess in schools"
+  ],
+  "landmark": {
+   "name": "Tatev Monastery",
+   "wiki": "Tatev Monastery"
+  },
+  "dish": {
+   "name": "Khorovats",
+   "wiki": "Khorovats"
+  },
+  "fact": "The world's oldest known leather shoe, about 5,500 years old, was found in a cave here.",
+  "hint": "Its alphabet has its own monument, and chess is a school subject."
+ },
+ "AZ": {
+  "aliases": [
+   "azerbaidjan"
+  ],
+  "animal": {
+   "name": "Karabakh horse",
+   "wiki": "Karabakh horse",
+   "status": "traditional",
+   "note": "A fast mountain horse breed prized for its shimmering golden chestnut coat."
+  },
+  "famous": [
+   "Flame Towers",
+   "Mud volcanoes",
+   "Carpet weaving",
+   "Mugham music"
+  ],
+  "landmark": {
+   "name": "Maiden Tower",
+   "wiki": "Maiden Tower (Baku)"
+  },
+  "dish": {
+   "name": "Dolma",
+   "wiki": "Dolma"
+  },
+  "fact": "It has hundreds of mud volcanoes, more than any other country.",
+  "hint": "The 'Land of Fire' on the Caspian Sea, with flame-shaped skyscrapers."
+ },
+ "BD": {
+  "aliases": [
+   "east pakistan"
+  ],
+  "animal": {
+   "name": "Bengal tiger",
+   "wiki": "Bengal tiger",
+   "status": "official",
+   "note": "The Royal Bengal tiger prowls the mangroves of the Sundarbans."
+  },
+  "famous": [
+   "Sundarbans mangroves",
+   "Cox's Bazar beach",
+   "Jamdani muslin",
+   "Colourful rickshaw art"
+  ],
+  "landmark": {
+   "name": "Sixty Dome Mosque",
+   "wiki": "Sixty Dome Mosque"
+  },
+  "dish": {
+   "name": "Panta bhat",
+   "wiki": "Panta bhat"
+  },
+  "fact": "The traditional calendar here has six seasons instead of four, including a separate rainy season.",
+  "hint": "Huge river delta with painted rickshaws and a 120 km natural beach."
+ },
+ "BH": {
+  "aliases": [
+   "bahrein",
+   "kingdom of bahrain"
+  ],
+  "animal": {
+   "name": "Arabian oryx",
+   "wiki": "Arabian oryx",
+   "status": "traditional",
+   "note": "Herds of this white antelope can be seen at the Al Areen Wildlife Park."
+  },
+  "famous": [
+   "Natural pearls",
+   "Formula One night race",
+   "Dilmun burial mounds",
+   "Tree of Life"
+  ],
+  "landmark": {
+   "name": "Qal'at al-Bahrain",
+   "wiki": "Qal'at al-Bahrain"
+  },
+  "dish": {
+   "name": "Machboos",
+   "wiki": "Kabsa"
+  },
+  "fact": "A lone mesquite called the Tree of Life has stood in its desert for about 400 years.",
+  "hint": "Small Gulf island kingdom whose name means 'two seas'."
+ },
+ "BN": {
+  "aliases": [
+   "brunei darussalam"
+  ],
+  "animal": {
+   "name": "White-bellied sea eagle",
+   "wiki": "White-bellied sea eagle",
+   "status": "associated",
+   "note": "Often listed as the national animal, though no official declaration was found."
+  },
+  "famous": [
+   "Kampong Ayer water village",
+   "Golden-domed mosques",
+   "Pristine rainforest",
+   "The Sultan's grand palace"
+  ],
+  "landmark": {
+   "name": "Omar Ali Saifuddien Mosque",
+   "wiki": "Omar Ali Saifuddien Mosque"
+  },
+  "dish": {
+   "name": "Ambuyat",
+   "wiki": "Ambuyat"
+  },
+  "fact": "The Sultan's official home, Istana Nurul Iman, has 1,788 rooms and is the world's largest residential palace.",
+  "hint": "A small, oil-rich sultanate on the island of Borneo."
+ },
+ "BT": {
+  "aliases": [
+   "druk yul"
+  ],
+  "animal": {
+   "name": "Takin",
+   "wiki": "Takin",
+   "status": "official",
+   "note": "Legend says a saint created this animal from the bones of a goat and a cow."
+  },
+  "famous": [
+   "Gross National Happiness",
+   "Cliffside monasteries",
+   "Archery",
+   "Colourful masked dances"
+  ],
+  "landmark": {
+   "name": "Tiger's Nest Monastery",
+   "wiki": "Paro Taktsang"
+  },
+  "dish": {
+   "name": "Ema datshi",
+   "wiki": "Ema datshi"
+  },
+  "fact": "Its forests absorb more carbon dioxide than the whole country emits, making it carbon negative.",
+  "hint": "Himalayan kingdom that measures happiness and flies a dragon flag."
+ },
+ "CN": {
+  "aliases": [
+   "prc",
+   "people's republic of china",
+   "peoples republic of china",
+   "mainland china"
+  ],
+  "animal": {
+   "name": "Giant panda",
+   "wiki": "Giant panda",
+   "status": "traditional",
+   "note": "A beloved national emblem that spends much of its day eating bamboo."
+  },
+  "famous": [
+   "The Great Wall",
+   "Giant pandas",
+   "Terracotta Army",
+   "Tea and silk"
+  ],
+  "landmark": {
+   "name": "Great Wall of China",
+   "wiki": "Great Wall of China"
+  },
+  "dish": {
+   "name": "Peking duck",
+   "wiki": "Peking duck"
+  },
+  "fact": "It uses a single official time zone, even though it stretches across about five.",
+  "hint": "Where paper, the compass and gunpowder were invented."
+ },
+ "GE": {
+  "aliases": [
+   "sakartvelo",
+   "republic of georgia"
+  ],
+  "animal": {
+   "name": "Grey wolf",
+   "wiki": "Wolf",
+   "status": "traditional",
+   "note": "Unofficially embraced as a national animal and linked with courage in folklore."
+  },
+  "famous": [
+   "Qvevri clay-pot wine",
+   "Polyphonic singing",
+   "Caucasus mountain towers",
+   "Cheese-filled khachapuri"
+  ],
+  "landmark": {
+   "name": "Gergeti Trinity Church",
+   "wiki": "Gergeti Trinity Church"
+  },
+  "dish": {
+   "name": "Khachapuri",
+   "wiki": "Khachapuri"
+  },
+  "fact": "Grape wine was being made here about 8,000 years ago, among the earliest evidence of winemaking found anywhere.",
+  "hint": "Caucasus home of cheese-boat bread and wine aged in buried clay pots."
+ },
+ "ID": {
+  "aliases": [
+   "dutch east indies",
+   "republic of indonesia"
+  ],
+  "animal": {
+   "name": "Komodo dragon",
+   "wiki": "Komodo dragon",
+   "status": "official",
+   "note": "Declared the national animal in 1993, it is the largest living lizard."
+  },
+  "famous": [
+   "Bali beaches and temples",
+   "Batik textiles",
+   "Komodo dragons",
+   "Shadow puppet theatre"
+  ],
+  "landmark": {
+   "name": "Borobudur",
+   "wiki": "Borobudur"
+  },
+  "dish": {
+   "name": "Rendang",
+   "wiki": "Rendang"
+  },
+  "fact": "It is made up of more than 17,000 islands, and over 700 languages are spoken across them.",
+  "hint": "The world's largest archipelago nation, home to giant lizards."
+ },
+ "IN": {
+  "aliases": [
+   "bharat",
+   "hindustan",
+   "republic of india"
+  ],
+  "animal": {
+   "name": "Bengal tiger",
+   "wiki": "Bengal tiger",
+   "status": "official",
+   "note": "Adopted as national animal in the 1970s; most of the world's wild tigers live here."
+  },
+  "famous": [
+   "Taj Mahal",
+   "Bollywood films",
+   "Yoga",
+   "Spices and curries"
+  ],
+  "landmark": {
+   "name": "Taj Mahal",
+   "wiki": "Taj Mahal"
+  },
+  "dish": {
+   "name": "Masala dosa",
+   "wiki": "Masala dosa"
+  },
+  "fact": "Chess is widely believed to descend from chaturanga, a board game known here since about the 6th or 7th century.",
+  "hint": "Land of Bollywood, yoga and a white marble monument to love."
+ },
+ "IR": {
+  "aliases": [
+   "persia",
+   "islamic republic of iran"
+  ],
+  "animal": {
+   "name": "Asiatic cheetah",
+   "wiki": "Asiatic cheetah",
+   "status": "associated",
+   "note": "No national animal is declared; the last wild Asiatic cheetahs survive here."
+  },
+  "famous": [
+   "Persian carpets",
+   "Classical poetry",
+   "Saffron",
+   "Ancient Persepolis"
+  ],
+  "landmark": {
+   "name": "Persepolis",
+   "wiki": "Persepolis"
+  },
+  "dish": {
+   "name": "Ghormeh sabzi",
+   "wiki": "Ghormeh sabzi"
+  },
+  "fact": "Ancient engineers here built domed yakhchals that could store ice in the desert through summer.",
+  "hint": "It grows most of the world's saffron and welcomes new year in spring."
+ },
+ "IQ": {
+  "aliases": [
+   "mesopotamia",
+   "republic of iraq"
+  ],
+  "animal": {
+   "name": "Chukar partridge",
+   "wiki": "Chukar partridge",
+   "status": "traditional",
+   "note": "Commonly listed as the national bird, and known for its striped sides and loud call."
+  },
+  "famous": [
+   "Ancient Mesopotamia",
+   "Babylon",
+   "Date palms",
+   "Marshland reed houses"
+  ],
+  "landmark": {
+   "name": "Ziggurat of Ur",
+   "wiki": "Ziggurat of Ur"
+  },
+  "dish": {
+   "name": "Masgouf",
+   "wiki": "Masgouf"
+  },
+  "fact": "One of the earliest known writing systems, cuneiform, began here more than 5,000 years ago.",
+  "hint": "Land between two rivers, where Babylon once stood."
+ },
+ "IL": {
+  "aliases": [
+   "state of israel"
+  ],
+  "animal": {
+   "name": "Eurasian hoopoe",
+   "wiki": "Common hoopoe",
+   "status": "official",
+   "note": "Declared national bird in 2008 after a public vote of about 155,000 people."
+  },
+  "famous": [
+   "Floating in the Dead Sea",
+   "Ancient Masada",
+   "Drip irrigation",
+   "Bauhaus White City"
+  ],
+  "landmark": {
+   "name": "Masada",
+   "wiki": "Masada"
+  },
+  "dish": {
+   "name": "Sabich",
+   "wiki": "Sabich"
+  },
+  "fact": "Scientists here grew a date palm from a seed about 2,000 years old, found at Masada.",
+  "hint": "Its national bird is the hoopoe, and its farmers pioneered drip irrigation."
+ },
+ "JO": {
+  "aliases": [
+   "hashemite kingdom of jordan",
+   "transjordan"
+  ],
+  "animal": {
+   "name": "Arabian oryx",
+   "wiki": "Arabian oryx",
+   "status": "traditional",
+   "note": "Reintroduced at the Shaumari reserve after vanishing from the wild."
+  },
+  "famous": [
+   "Rose-red city of Petra",
+   "Wadi Rum desert",
+   "Dead Sea mud",
+   "Madaba mosaics"
+  ],
+  "landmark": {
+   "name": "Petra",
+   "wiki": "Petra"
+  },
+  "dish": {
+   "name": "Mansaf",
+   "wiki": "Mansaf"
+  },
+  "fact": "The oldest known bread, baked about 14,400 years ago, was found in its Black Desert.",
+  "hint": "A rose-red city carved in rock and a desert that stars as Mars in films."
+ },
+ "JP": {
+  "aliases": [
+   "nippon",
+   "nihon"
+  ],
+  "animal": {
+   "name": "Green pheasant",
+   "wiki": "Green pheasant",
+   "status": "traditional",
+   "note": "Chosen as national bird by the Ornithological Society of Japan in 1947."
+  },
+  "famous": [
+   "Cherry blossoms",
+   "Bullet trains",
+   "Anime and manga",
+   "Sushi"
+  ],
+  "landmark": {
+   "name": "Mount Fuji",
+   "wiki": "Mount Fuji"
+  },
+  "dish": {
+   "name": "Ramen",
+   "wiki": "Ramen"
+  },
+  "fact": "The world's oldest hotel, Nishiyama Onsen Keiunkan, has been welcoming guests here since 705 CE.",
+  "hint": "Bullet trains race past a snow-capped volcano and cherry trees."
+ },
+ "KZ": {
+  "aliases": [
+   "kazakstan",
+   "qazaqstan"
+  ],
+  "animal": {
+   "name": "Golden eagle",
+   "wiki": "Golden eagle",
+   "status": "traditional",
+   "note": "Eagle hunting is a treasured tradition, and a steppe eagle soars on the flag."
+  },
+  "famous": [
+   "Baikonur Cosmodrome",
+   "Endless steppe",
+   "Eagle hunting",
+   "Wild apple forests"
+  ],
+  "landmark": {
+   "name": "Charyn Canyon",
+   "wiki": "Charyn Canyon"
+  },
+  "dish": {
+   "name": "Beshbarmak",
+   "wiki": "Beshbarmak"
+  },
+  "fact": "The ancestor of modern apples still grows wild in its Tian Shan mountains.",
+  "hint": "The world's largest landlocked country, where the first man in space took off."
+ },
+ "KG": {
+  "aliases": [
+   "kirghizia",
+   "kirgizstan",
+   "kyrgyz republic",
+   "kirgizia"
+  ],
+  "animal": {
+   "name": "Snow leopard",
+   "wiki": "Snow leopard",
+   "status": "official",
+   "note": "Recognised as a national symbol by a presidential decree in December 2023."
+  },
+  "famous": [
+   "Yurts and nomad culture",
+   "Issyk-Kul lake",
+   "Epic of Manas",
+   "World Nomad Games"
+  ],
+  "landmark": {
+   "name": "Issyk-Kul",
+   "wiki": "Issyk-Kul"
+  },
+  "dish": {
+   "name": "Kumis",
+   "wiki": "Kumis"
+  },
+  "fact": "Versions of its Epic of Manas run to about 500,000 lines, among the longest poems ever recorded.",
+  "hint": "Its flag shows the top of a yurt, and it hosted the first World Nomad Games."
+ },
+ "KH": {
+  "aliases": [
+   "kampuchea",
+   "kingdom of cambodia"
+  ],
+  "animal": {
+   "name": "Giant ibis",
+   "wiki": "Giant ibis",
+   "status": "official",
+   "note": "National bird by royal decree; one of the rarest and largest ibises in the world."
+  },
+  "famous": [
+   "Angkor Wat",
+   "Apsara dance",
+   "Tonle Sap floating villages",
+   "Kampot pepper"
+  ],
+  "landmark": {
+   "name": "Angkor Wat",
+   "wiki": "Angkor Wat"
+  },
+  "dish": {
+   "name": "Fish amok",
+   "wiki": "Fish amok"
+  },
+  "fact": "The Tonle Sap river reverses direction every year, swelling the lake it connects to.",
+  "hint": "An ancient temple, the largest religious monument on Earth, is on its flag."
+ },
+ "KR": {
+  "aliases": [
+   "republic of korea",
+   "rok",
+   "s korea"
+  ],
+  "animal": {
+   "name": "Siberian tiger",
+   "wiki": "Siberian tiger",
+   "status": "traditional",
+   "note": "Tigers fill Korean folklore and inspired the mascot of the 1988 Olympics."
+  },
+  "famous": [
+   "K-pop",
+   "Kimchi",
+   "Taekwondo",
+   "Korean TV dramas"
+  ],
+  "landmark": {
+   "name": "Gyeongbokgung Palace",
+   "wiki": "Gyeongbokgung"
+  },
+  "dish": {
+   "name": "Bibimbap",
+   "wiki": "Bibimbap"
+  },
+  "fact": "Its alphabet, Hangul, has its own public holiday every year on 9 October.",
+  "hint": "Home of K-pop, kimchi and taekwondo."
+ },
+ "KW": {
+  "aliases": [
+   "state of kuwait"
+  ],
+  "animal": {
+   "name": "Dromedary camel",
+   "wiki": "Dromedary",
+   "status": "traditional",
+   "note": "The 'ship of the desert' is widely listed as the national animal."
+  },
+  "famous": [
+   "Kuwait Towers",
+   "Pearl diving heritage",
+   "Dhow sailing boats",
+   "Diwaniya gatherings"
+  ],
+  "landmark": {
+   "name": "Kuwait Towers",
+   "wiki": "Kuwait Towers"
+  },
+  "dish": {
+   "name": "Harees",
+   "wiki": "Harees"
+  },
+  "fact": "It has no permanent rivers, so most of its drinking water comes from desalinated seawater.",
+  "hint": "Gulf state known for blue-dotted water towers and a very strong currency."
+ },
+ "LA": {
+  "aliases": [
+   "lao",
+   "lao pdr",
+   "lao people's democratic republic"
+  ],
+  "animal": {
+   "name": "Asian elephant",
+   "wiki": "Asian elephant",
+   "status": "traditional",
+   "note": "The country was once known as Lan Xang, the 'Land of a Million Elephants'."
+  },
+  "famous": [
+   "Luang Prabang temples",
+   "Plain of Jars",
+   "Mekong River",
+   "Turquoise Kuang Si Falls"
+  ],
+  "landmark": {
+   "name": "Pha That Luang",
+   "wiki": "Pha That Luang"
+  },
+  "dish": {
+   "name": "Larb",
+   "wiki": "Larb"
+  },
+  "fact": "Its Khone Falls on the Mekong are the widest waterfall in the world, at over 10 km across.",
+  "hint": "Southeast Asia's only landlocked country, with a plain of giant stone jars."
+ },
+ "LB": {
+  "aliases": [
+   "lubnan",
+   "lebanese republic"
+  ],
+  "animal": {
+   "name": "Striped hyena",
+   "wiki": "Striped hyena",
+   "status": "traditional",
+   "note": "Widely listed as the national animal, this shy scavenger is legally protected."
+  },
+  "famous": [
+   "Ancient cedar trees",
+   "Baalbek temples",
+   "Mezze feasts",
+   "Jeita Grotto caves"
+  ],
+  "landmark": {
+   "name": "Baalbek",
+   "wiki": "Baalbek"
+  },
+  "dish": {
+   "name": "Kibbeh",
+   "wiki": "Kibbeh"
+  },
+  "fact": "A cut stone block found at Baalbek weighs about 1,650 tonnes, among the largest ever quarried.",
+  "hint": "A green cedar stands on its flag, and Phoenicians once sailed from its ports."
+ }
+}

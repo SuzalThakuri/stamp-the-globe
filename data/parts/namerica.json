@@ -1,0 +1,634 @@
+{
+ "AG": {
+  "aliases": [
+   "antigua",
+   "barbuda",
+   "antigua & barbuda"
+  ],
+  "animal": {
+   "name": "Fallow deer",
+   "wiki": "European fallow deer",
+   "status": "official",
+   "note": "Herds of these spotted deer roam Barbuda and nearby Guiana Island."
+  },
+  "famous": [
+   "365 beaches, as locals say",
+   "Antigua Sailing Week",
+   "Pink sands of Barbuda",
+   "Antigua black pineapple"
+  ],
+  "landmark": {
+   "name": "Nelson's Dockyard",
+   "wiki": "Nelson's Dockyard"
+  },
+  "dish": {
+   "name": "Fungee and pepperpot",
+   "wiki": "Cou-cou"
+  },
+  "fact": "Barbuda's Codrington Lagoon is home to one of the world's largest colonies of magnificent frigatebirds.",
+  "hint": "Two main islands, one Georgian dockyard and, they say, a beach for every day."
+ },
+ "BS": {
+  "aliases": [
+   "bahamas",
+   "the bahamas"
+  ],
+  "animal": {
+   "name": "American flamingo",
+   "wiki": "American flamingo",
+   "status": "official",
+   "note": "Great Inagua island hosts tens of thousands of these pink national birds."
+  },
+  "famous": [
+   "Swimming pigs of Exuma",
+   "Junkanoo parades",
+   "Clear turquoise water",
+   "Pink Sands Beach"
+  ],
+  "landmark": {
+   "name": "Dean's Blue Hole",
+   "wiki": "Dean's Blue Hole"
+  },
+  "dish": {
+   "name": "Cracked conch",
+   "wiki": "Conch"
+  },
+  "fact": "Dean's Blue Hole, a sinkhole in the sea just off a Long Island beach, plunges about 202 metres.",
+  "hint": "Hundreds of low coral islands near Florida where pigs paddle in the sea."
+ },
+ "BZ": {
+  "aliases": [
+   "british honduras"
+  ],
+  "animal": {
+   "name": "Baird's tapir",
+   "wiki": "Baird's tapir",
+   "status": "official",
+   "note": "Known locally as the mountain cow, it is Central America's largest land mammal."
+  },
+  "famous": [
+   "Great Blue Hole diving",
+   "Belize Barrier Reef",
+   "Maya temples and caves",
+   "Jaguar reserve at Cockscomb"
+  ],
+  "landmark": {
+   "name": "Great Blue Hole",
+   "wiki": "Great Blue Hole"
+  },
+  "dish": {
+   "name": "Rice and beans",
+   "wiki": "Rice and beans"
+  },
+  "fact": "It is the only Central American country whose official language is English.",
+  "hint": "English-speaking Central American nation with a giant round hole in its reef."
+ },
+ "BB": {
+  "aliases": [
+   "bim"
+  ],
+  "animal": {
+   "name": "Brown pelican",
+   "wiki": "Brown pelican",
+   "status": "traditional",
+   "note": "A pelican supports the coat of arms, recalling the birds that once nested on Pelican Island."
+  },
+  "famous": [
+   "Birthplace of Rihanna",
+   "Historic rum distilleries",
+   "Crop Over festival",
+   "Flying fish"
+  ],
+  "landmark": {
+   "name": "Harrison's Cave",
+   "wiki": "Harrison's Cave"
+  },
+  "dish": {
+   "name": "Cou-cou and flying fish",
+   "wiki": "Cou-cou"
+  },
+  "fact": "Mount Gay rum traces its history to a 1703 deed, making it one of the oldest rum brands in the world.",
+  "hint": "Easternmost Caribbean island, with a broken trident on its flag."
+ },
+ "CA": {
+  "aliases": [],
+  "animal": {
+   "name": "North American beaver",
+   "wiki": "North American beaver",
+   "status": "official",
+   "note": "The beaver became an official national symbol by an act of parliament in 1975."
+  },
+  "famous": [
+   "Maple syrup",
+   "Ice hockey",
+   "Rocky Mountain lakes",
+   "Northern lights"
+  ],
+  "landmark": {
+   "name": "Niagara Falls",
+   "wiki": "Niagara Falls"
+  },
+  "dish": {
+   "name": "Poutine",
+   "wiki": "Poutine"
+  },
+  "fact": "It has the longest coastline of any country, at more than 200,000 kilometres including its islands.",
+  "hint": "Second-largest country on Earth, with a red leaf on its flag."
+ },
+ "CR": {
+  "aliases": [],
+  "animal": {
+   "name": "Sloth",
+   "wiki": "Brown-throated sloth",
+   "status": "official",
+   "note": "Two- and three-toed sloths were declared national symbols by law in 2021."
+  },
+  "famous": [
+   "Pura vida lifestyle",
+   "Rainforest wildlife",
+   "Volcanoes and hot springs",
+   "Colourful painted oxcarts"
+  ],
+  "landmark": {
+   "name": "Arenal Volcano",
+   "wiki": "Arenal Volcano"
+  },
+  "dish": {
+   "name": "Gallo pinto",
+   "wiki": "Gallo pinto"
+  },
+  "fact": "This country abolished its army in 1948 and turned a former barracks into its National Museum.",
+  "hint": "Sloths, volcanoes and a \"pura vida\" attitude, with no army since 1948."
+ },
+ "CU": {
+  "aliases": [],
+  "animal": {
+   "name": "Cuban trogon (tocororo)",
+   "wiki": "Cuban trogon",
+   "status": "traditional",
+   "note": "Its red, white and blue feathers match the colours of the flag."
+  },
+  "famous": [
+   "Classic 1950s cars",
+   "Hand-rolled cigars",
+   "Son and salsa music",
+   "Baseball"
+  ],
+  "landmark": {
+   "name": "El Capitolio, Havana",
+   "wiki": "National Capitol of Cuba"
+  },
+  "dish": {
+   "name": "Ropa vieja",
+   "wiki": "Ropa vieja"
+  },
+  "fact": "The world's smallest bird, the bee hummingbird, lives only here and measures about 5 to 6 centimetres.",
+  "hint": "Largest Caribbean island, where vintage cars cruise to son music."
+ },
+ "DM": {
+  "aliases": [
+   "commonwealth of dominica"
+  ],
+  "animal": {
+   "name": "Sisserou parrot",
+   "wiki": "Imperial amazon",
+   "status": "official",
+   "note": "This purple-breasted parrot lives only here and appears on the national flag."
+  },
+  "famous": [
+   "Boiling Lake hike",
+   "Year-round sperm whales",
+   "Waitukubuli National Trail",
+   "Kalinago culture"
+  ],
+  "landmark": {
+   "name": "Boiling Lake",
+   "wiki": "Boiling Lake"
+  },
+  "dish": {
+   "name": "Callaloo soup",
+   "wiki": "Callaloo"
+  },
+  "fact": "In 2023 it announced plans for the world's first marine reserve dedicated to sperm whales.",
+  "hint": "\"Nature Island\" with a purple parrot on its flag and a lake that boils."
+ },
+ "DO": {
+  "aliases": [
+   "dr",
+   "dominican rep",
+   "the dominican republic",
+   "republica dominicana"
+  ],
+  "animal": {
+   "name": "Palmchat (cigua palmera)",
+   "wiki": "Palmchat",
+   "status": "official",
+   "note": "This sociable bird builds big shared stick nests in royal palms on Hispaniola."
+  },
+  "famous": [
+   "Merengue and bachata",
+   "Punta Cana beaches",
+   "Baseball stars",
+   "Larimar blue gemstone"
+  ],
+  "landmark": {
+   "name": "Colonial City, Santo Domingo",
+   "wiki": "Ciudad Colonial (Santo Domingo)"
+  },
+  "dish": {
+   "name": "Mangú",
+   "wiki": "Mangú"
+  },
+  "fact": "It has both the Caribbean's highest peak, Pico Duarte, and its lowest point, Lake Enriquillo, below sea level.",
+  "hint": "Birthplace of merengue and bachata, sharing an island with one neighbour."
+ },
+ "GD": {
+  "aliases": [
+   "isle of spice"
+  ],
+  "animal": {
+   "name": "Grenada dove",
+   "wiki": "Grenada dove",
+   "status": "official",
+   "note": "Found nowhere else, this shy dove is one of the rarest birds in the world."
+  },
+  "famous": [
+   "Nutmeg and other spices",
+   "Underwater sculpture park",
+   "Grand Anse Beach",
+   "Tree-to-bar chocolate"
+  ],
+  "landmark": {
+   "name": "St. George's harbour",
+   "wiki": "St. George's, Grenada"
+  },
+  "dish": {
+   "name": "Oil down",
+   "wiki": "Oil down"
+  },
+  "fact": "Its Molinere Bay sculpture park, opened in 2006, is widely called the world's first underwater sculpture park.",
+  "hint": "A Caribbean island with a nutmeg on its flag."
+ },
+ "GT": {
+  "aliases": [],
+  "animal": {
+   "name": "Resplendent quetzal",
+   "wiki": "Resplendent quetzal",
+   "status": "official",
+   "note": "Males grow shimmering green tail feathers up to about a metre long."
+  },
+  "famous": [
+   "Ancient Maya cities",
+   "Lake Atitlán",
+   "Antigua Guatemala streets",
+   "Handwoven Maya textiles"
+  ],
+  "landmark": {
+   "name": "Tikal",
+   "wiki": "Tikal"
+  },
+  "dish": {
+   "name": "Pepián",
+   "wiki": "Pepián"
+  },
+  "fact": "The national currency is named after the national bird: both are called the quetzal.",
+  "hint": "You can pay with a bird here: its money is named after the quetzal."
+ },
+ "HN": {
+  "aliases": [],
+  "animal": {
+   "name": "White-tailed deer",
+   "wiki": "White-tailed deer",
+   "status": "official",
+   "note": "Declared the national animal in 1993, alongside the scarlet macaw as national bird."
+  },
+  "famous": [
+   "Copán Maya ruins",
+   "Diving in the Bay Islands",
+   "Scarlet macaws",
+   "Highland coffee"
+  ],
+  "landmark": {
+   "name": "Copán",
+   "wiki": "Copán"
+  },
+  "dish": {
+   "name": "Baleada",
+   "wiki": "Baleada"
+  },
+  "fact": "The Hieroglyphic Stairway at Copán carries the longest known ancient Maya text, with about 2,200 glyphs.",
+  "hint": "Copán ruins, baleadas and five blue stars on the flag."
+ },
+ "HT": {
+  "aliases": [
+   "ayiti"
+  ],
+  "animal": {
+   "name": "Hispaniolan trogon",
+   "wiki": "Hispaniolan trogon",
+   "status": "traditional",
+   "note": "Its Creole name, kanson wouj, means \"red trousers\", after its bright red belly."
+  },
+  "famous": [
+   "Citadelle Laferrière",
+   "Vibrant naïve painting",
+   "Kompa music",
+   "Metal drum sculpture"
+  ],
+  "landmark": {
+   "name": "Citadelle Laferrière",
+   "wiki": "Citadelle Laferrière"
+  },
+  "dish": {
+   "name": "Soup joumou",
+   "wiki": "Soup joumou"
+  },
+  "fact": "Soup joumou, a squash soup shared every 1 January to mark independence, joined UNESCO's heritage list in 2021.",
+  "hint": "Its mountaintop Citadelle is one of the largest fortresses in the Americas."
+ },
+ "JM": {
+  "aliases": [],
+  "animal": {
+   "name": "Doctor bird",
+   "wiki": "Red-billed streamertail",
+   "status": "official",
+   "note": "This long-tailed hummingbird is found only on this island."
+  },
+  "famous": [
+   "Reggae and Bob Marley",
+   "Usain Bolt and sprinting",
+   "Blue Mountain coffee",
+   "Jerk cooking"
+  ],
+  "landmark": {
+   "name": "Dunn's River Falls",
+   "wiki": "Dunn's River Falls"
+  },
+  "dish": {
+   "name": "Ackee and saltfish",
+   "wiki": "Ackee and saltfish"
+  },
+  "fact": "Its black, green and gold banner is the only current national flag without red, white or blue.",
+  "hint": "Home of reggae, jerk spice and the fastest man ever timed over 100 m."
+ },
+ "KN": {
+  "aliases": [
+   "st kitts",
+   "saint kitts",
+   "st kitts and nevis",
+   "nevis",
+   "st kitts & nevis",
+   "saint christopher and nevis"
+  ],
+  "animal": {
+   "name": "Brown pelican",
+   "wiki": "Brown pelican",
+   "status": "official",
+   "note": "The national bird also appears on both sides of the coat of arms."
+  },
+  "famous": [
+   "Brimstone Hill Fortress",
+   "Scenic sugar railway",
+   "Vervet monkeys",
+   "Nevis Peak hikes"
+  ],
+  "landmark": {
+   "name": "Brimstone Hill Fortress",
+   "wiki": "Brimstone Hill Fortress National Park"
+  },
+  "dish": {
+   "name": "Goat water",
+   "wiki": "Goat water"
+  },
+  "fact": "At about 261 square kilometres, it is the smallest sovereign state in the Americas by both area and population.",
+  "hint": "Smallest nation in the Americas: two islands and an old sugar railway."
+ },
+ "LC": {
+  "aliases": [
+   "st lucia"
+  ],
+  "animal": {
+   "name": "Saint Lucia parrot",
+   "wiki": "Saint Lucia amazon",
+   "status": "official",
+   "note": "Named national bird in 1979, this blue-faced parrot lives only on this island."
+  },
+  "famous": [
+   "The twin Pitons",
+   "Sulphur Springs mud baths",
+   "Saint Lucia Jazz Festival",
+   "Fine cocoa and chocolate"
+  ],
+  "landmark": {
+   "name": "The Pitons",
+   "wiki": "Pitons (Saint Lucia)"
+  },
+  "dish": {
+   "name": "Green figs and saltfish",
+   "wiki": "Dried and salted cod"
+  },
+  "fact": "Its two Nobel laureates, Arthur Lewis and Derek Walcott, were both born on 23 January.",
+  "hint": "Island of twin volcanic spires and two Nobel Prize winners."
+ },
+ "MX": {
+  "aliases": [
+   "méxico",
+   "united mexican states"
+  ],
+  "animal": {
+   "name": "Golden eagle",
+   "wiki": "Golden eagle",
+   "status": "traditional",
+   "note": "The eagle on a cactus, from an Aztec legend, sits at the centre of the flag."
+  },
+  "famous": [
+   "Day of the Dead",
+   "Mariachi music",
+   "Maya and Aztec pyramids",
+   "Tacos and mole"
+  ],
+  "landmark": {
+   "name": "Chichen Itza",
+   "wiki": "Chichen Itza"
+  },
+  "dish": {
+   "name": "Mole",
+   "wiki": "Mole (sauce)"
+  },
+  "fact": "The Great Pyramid of Cholula is the largest pyramid on Earth by volume, bigger than the Great Pyramid of Giza.",
+  "hint": "Mariachis, marigolds and an eagle on a cactus."
+ },
+ "NI": {
+  "aliases": [],
+  "animal": {
+   "name": "Turquoise-browed motmot",
+   "wiki": "Turquoise-browed motmot",
+   "status": "official",
+   "note": "Called guardabarranco, it was declared national bird by law in 2012."
+  },
+  "famous": [
+   "Volcano boarding",
+   "Lake island of Ometepe",
+   "Colonial city of Granada",
+   "Poet Rubén Darío"
+  ],
+  "landmark": {
+   "name": "Granada",
+   "wiki": "Granada, Nicaragua"
+  },
+  "dish": {
+   "name": "Nacatamal",
+   "wiki": "Nacatamal"
+  },
+  "fact": "Bull sharks swim up the San Juan River from the Caribbean and can reach the country's huge freshwater lake.",
+  "hint": "Land of lakes and volcanoes, where people sled down Cerro Negro."
+ },
+ "PA": {
+  "aliases": [],
+  "animal": {
+   "name": "Harpy eagle",
+   "wiki": "Harpy eagle",
+   "status": "official",
+   "note": "National bird by a 2002 law; its talons can be as long as a grizzly bear's claws."
+  },
+  "famous": [
+   "Panama Canal",
+   "Geisha coffee",
+   "Guna mola textiles",
+   "San Blas Islands"
+  ],
+  "landmark": {
+   "name": "Casco Viejo",
+   "wiki": "Casco Viejo, Panama"
+  },
+  "dish": {
+   "name": "Sancocho",
+   "wiki": "Sancocho"
+  },
+  "fact": "In 1928 Richard Halliburton swam the length of the Panama Canal and paid a toll of just 36 cents.",
+  "hint": "Ships take a famous shortcut between two oceans here."
+ },
+ "SV": {
+  "aliases": [
+   "salvador"
+  ],
+  "animal": {
+   "name": "Torogoz (motmot)",
+   "wiki": "Turquoise-browed motmot",
+   "status": "official",
+   "note": "Declared national bird in 1999, it swings its racket-tipped tail like a pendulum."
+  },
+  "famous": [
+   "Pacific surf breaks",
+   "Pupusas",
+   "Chain of volcanoes",
+   "Ruta de las Flores"
+  ],
+  "landmark": {
+   "name": "Santa Ana Volcano",
+   "wiki": "Santa Ana Volcano"
+  },
+  "dish": {
+   "name": "Pupusa",
+   "wiki": "Pupusa"
+  },
+  "fact": "Joya de Cerén, a Maya farming village buried by volcanic ash around 600 AD, is called the Pompeii of the Americas.",
+  "hint": "Smallest mainland country in Central America, famed for surf and pupusas."
+ },
+ "TT": {
+  "aliases": [
+   "trinidad",
+   "tobago",
+   "trinidad & tobago",
+   "t&t"
+  ],
+  "animal": {
+   "name": "Scarlet ibis",
+   "wiki": "Scarlet ibis",
+   "status": "official",
+   "note": "Trinidad's national bird; Tobago is represented by the cocrico."
+  },
+  "famous": [
+   "Steelpan music",
+   "Trinidad Carnival",
+   "Calypso and soca",
+   "Pitch Lake"
+  ],
+  "landmark": {
+   "name": "Pigeon Point, Tobago",
+   "wiki": "Pigeon Point, Tobago"
+  },
+  "dish": {
+   "name": "Doubles",
+   "wiki": "Doubles (food)"
+  },
+  "fact": "Its Pitch Lake at La Brea is the largest natural deposit of asphalt in the world.",
+  "hint": "Twin islands that gave the world the steelpan, calypso and soca."
+ },
+ "US": {
+  "aliases": [
+   "usa",
+   "us",
+   "america",
+   "united states of america",
+   "the united states",
+   "the states"
+  ],
+  "animal": {
+   "name": "Bald eagle",
+   "wiki": "Bald eagle",
+   "status": "official",
+   "note": "A symbol since 1782, it was made the national bird by law in December 2024."
+  },
+  "famous": [
+   "Hollywood films",
+   "Jazz and hip-hop",
+   "National parks",
+   "Moon landings"
+  ],
+  "landmark": {
+   "name": "Grand Canyon",
+   "wiki": "Grand Canyon"
+  },
+  "dish": {
+   "name": "Hamburger",
+   "wiki": "Hamburger"
+  },
+  "fact": "Yellowstone, widely seen as the world's first national park, has about half of the planet's active geysers.",
+  "hint": "Fifty stars, thirteen stripes and one enormous canyon."
+ },
+ "VC": {
+  "aliases": [
+   "st vincent",
+   "saint vincent",
+   "st vincent and the grenadines",
+   "saint vincent & the grenadines",
+   "st vincent & the grenadines",
+   "svg",
+   "st vincent and grenadines",
+   "saint vincent and grenadines"
+  ],
+  "animal": {
+   "name": "Saint Vincent parrot",
+   "wiki": "Saint Vincent amazon",
+   "status": "official",
+   "note": "This gold, green and blue national bird lives wild only on the main island."
+  },
+  "famous": [
+   "Sailing the Grenadines",
+   "Tobago Cays turtles",
+   "Pirates film locations",
+   "La Soufrière volcano"
+  ],
+  "landmark": {
+   "name": "Tobago Cays",
+   "wiki": "Tobago Cays"
+  },
+  "dish": {
+   "name": "Roasted breadfruit and jackfish",
+   "wiki": "Breadfruit"
+  },
+  "fact": "Its botanic gardens, founded in 1765, are among the oldest in the Western Hemisphere.",
+  "hint": "32 islands and cays, a smoking Soufrière and three green diamonds on the flag."
+ }
+}

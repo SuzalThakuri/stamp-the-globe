@@ -1,0 +1,776 @@
+{
+ "AO": {
+  "aliases": [
+   "republic of angola"
+  ],
+  "animal": {
+   "name": "Giant sable antelope",
+   "wiki": "Giant sable antelope",
+   "status": "traditional",
+   "note": "Found only in Angola; the national football team is nicknamed after it."
+  },
+  "famous": [
+   "Kizomba and semba music",
+   "Kalandula Falls",
+   "Giant sable antelopes",
+   "Welwitschia desert plants"
+  ],
+  "landmark": {
+   "name": "Kalandula Falls",
+   "wiki": "Kalandula Falls"
+  },
+  "dish": {
+   "name": "Funge",
+   "wiki": "Funge"
+  },
+  "fact": "Angola's giant sable was feared extinct until camera traps photographed a surviving herd in 2005.",
+  "hint": "Atlantic coast giant of southern Africa where Portuguese is spoken and kizomba was born."
+ },
+ "BI": {
+  "aliases": [
+   "republic of burundi",
+   "urundi"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "A lion's head appears on the shield of Burundi's coat of arms."
+  },
+  "famous": [
+   "Royal drummers",
+   "Lake Tanganyika beaches",
+   "Highland coffee",
+   "Karera waterfalls"
+  ],
+  "landmark": {
+   "name": "Karera Falls",
+   "wiki": "Karera waterfalls"
+  },
+  "dish": {
+   "name": "Isombe",
+   "wiki": "Isombe"
+  },
+  "fact": "A small stone pyramid at Rutovu marks a spring regarded as the southernmost source of the Nile.",
+  "hint": "Small, hilly land on Lake Tanganyika, famed for thundering royal drummers."
+ },
+ "BJ": {
+  "aliases": [
+   "dahomey",
+   "republic of benin"
+  ],
+  "animal": {
+   "name": "Leopard",
+   "wiki": "African leopard",
+   "status": "traditional",
+   "note": "A pair of leopards supports the shield on Benin's coat of arms."
+  },
+  "famous": [
+   "Ganvié stilt village",
+   "Birthplace of Vodun",
+   "Royal Palaces of Abomey",
+   "Pendjari wildlife"
+  ],
+  "landmark": {
+   "name": "Ganvié stilt village",
+   "wiki": "Ganvie"
+  },
+  "dish": {
+   "name": "Kuli-kuli (peanut snack)",
+   "wiki": "Kuli-kuli"
+  },
+  "fact": "Benin celebrates its Vodun heritage with a public holiday every January.",
+  "hint": "Narrow West African land with a town on stilts, and a birthplace of Vodun."
+ },
+ "BF": {
+  "aliases": [
+   "burkina",
+   "upper volta"
+  ],
+  "animal": {
+   "name": "White stallion",
+   "wiki": "Horse",
+   "status": "traditional",
+   "note": "Two white stallions support the coat of arms, recalling the horse of Princess Yennenga."
+  },
+  "famous": [
+   "FESPACO film festival",
+   "Sudanese-style mud mosques",
+   "Ruins of Loropéni",
+   "Faso dan fani cloth"
+  ],
+  "landmark": {
+   "name": "Grand Mosque of Bobo-Dioulasso",
+   "wiki": "Grand Mosque of Bobo-Dioulasso"
+  },
+  "dish": {
+   "name": "Riz gras",
+   "wiki": "Riz gras"
+  },
+  "fact": "The top prize at FESPACO, the country's great film festival, is the Golden Stallion of Yennenga.",
+  "hint": "Its name means \"land of upright people\" and it hosts a huge African film festival."
+ },
+ "BW": {
+  "aliases": [
+   "bechuanaland",
+   "republic of botswana"
+  ],
+  "animal": {
+   "name": "Plains zebra",
+   "wiki": "Plains zebra",
+   "status": "traditional",
+   "note": "Two zebras support the coat of arms; the flag's black and white bands are often likened to their stripes."
+  },
+  "famous": [
+   "Okavango Delta",
+   "Huge elephant herds",
+   "Diamonds",
+   "Kalahari Desert"
+  ],
+  "landmark": {
+   "name": "Okavango Delta",
+   "wiki": "Okavango Delta"
+  },
+  "dish": {
+   "name": "Seswaa",
+   "wiki": "Seswaa"
+  },
+  "fact": "The Okavango River never reaches the sea: it fans out into a vast wetland in the Kalahari sands.",
+  "hint": "A river ends in the desert here, and elephants roam in record numbers."
+ },
+ "CF": {
+  "aliases": [
+   "car",
+   "ubangi-shari",
+   "oubangui-chari",
+   "centrafrique"
+  ],
+  "animal": {
+   "name": "African forest elephant",
+   "wiki": "African forest elephant",
+   "status": "traditional",
+   "note": "An elephant's head fills one quarter of the shield on the coat of arms."
+  },
+  "famous": [
+   "Dzanga-Sangha rainforest",
+   "Forest elephants",
+   "Boali waterfalls",
+   "Aka polyphonic singing"
+  ],
+  "landmark": {
+   "name": "Boali waterfalls",
+   "wiki": "Boali"
+  },
+  "dish": {
+   "name": "Chikwangue (cassava loaf)",
+   "wiki": "Chikwangue"
+  },
+  "fact": "At Dzanga Bai, a rainforest clearing, dozens of forest elephants can be seen gathering at once.",
+  "hint": "Landlocked, with Sango as a national language and a clearing full of forest elephants."
+ },
+ "CI": {
+  "aliases": [
+   "cote d'ivoire",
+   "côte d'ivoire",
+   "cote divoire"
+  ],
+  "animal": {
+   "name": "African forest elephant",
+   "wiki": "African forest elephant",
+   "status": "traditional",
+   "note": "An elephant's head is the centrepiece of the coat of arms; the football team is the Elephants."
+  },
+  "famous": [
+   "Cocoa beans",
+   "Basilica of Our Lady of Peace",
+   "Coupé-décalé music",
+   "Taï rainforest chimpanzees"
+  ],
+  "landmark": {
+   "name": "Basilica of Our Lady of Peace",
+   "wiki": "Basilica of Our Lady of Peace"
+  },
+  "dish": {
+   "name": "Attiéké",
+   "wiki": "Acheke"
+  },
+  "fact": "It is the world's largest cocoa producer, so your chocolate bar may well have started here.",
+  "hint": "The world's top cocoa grower, whose footballers are called the Elephants."
+ },
+ "CM": {
+  "aliases": [
+   "cameroun",
+   "kamerun",
+   "republic of cameroon"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The lion is a popular national symbol; the football team is the Indomitable Lions."
+  },
+  "famous": [
+   "Indomitable Lions football",
+   "Mount Cameroon volcano",
+   "Makossa music",
+   "Goliath frogs"
+  ],
+  "landmark": {
+   "name": "Mount Cameroon",
+   "wiki": "Mount Cameroon"
+  },
+  "dish": {
+   "name": "Ndolé",
+   "wiki": "Ndolé"
+  },
+  "fact": "The world's largest frog, the goliath frog, lives here and can weigh more than 3 kg.",
+  "hint": "\"Africa in miniature\", home of makossa music and the Indomitable Lions."
+ },
+ "CD": {
+  "aliases": [
+   "dr congo",
+   "drc",
+   "congo-kinshasa",
+   "congo kinshasa",
+   "democratic republic of congo",
+   "zaire",
+   "democratic republic of the congo",
+   "congo drc",
+   "dr of congo"
+  ],
+  "animal": {
+   "name": "Okapi",
+   "wiki": "Okapi",
+   "status": "traditional",
+   "note": "Wild okapis live only in DR Congo. The state emblem features a leopard instead."
+  },
+  "famous": [
+   "Okapis",
+   "Congolese rumba",
+   "Virunga mountain gorillas",
+   "Mount Nyiragongo"
+  ],
+  "landmark": {
+   "name": "Mount Nyiragongo",
+   "wiki": "Mount Nyiragongo"
+  },
+  "dish": {
+   "name": "Moambe chicken",
+   "wiki": "Moambe chicken"
+  },
+  "fact": "The Congo River is the world's deepest known river, with measured depths of more than 200 metres.",
+  "hint": "This rainforest giant is the only wild home of the okapi."
+ },
+ "CG": {
+  "aliases": [
+   "republic of congo",
+   "congo-brazzaville",
+   "congo brazzaville",
+   "congo republic"
+  ],
+  "animal": {
+   "name": "African forest elephant",
+   "wiki": "African forest elephant",
+   "status": "traditional",
+   "note": "Two elephants support the coat of arms, whose shield also shows a red lion."
+  },
+  "famous": [
+   "La Sape dandy fashion",
+   "Lowland gorillas",
+   "Odzala-Kokoua rainforest",
+   "Congolese rumba"
+  ],
+  "landmark": {
+   "name": "Nouabalé-Ndoki National Park",
+   "wiki": "Nouabalé-Ndoki National Park"
+  },
+  "dish": {
+   "name": "Saka saka",
+   "wiki": "Saka saka"
+  },
+  "fact": "Its capital, Brazzaville, faces Kinshasa across the river: two national capitals in plain sight.",
+  "hint": "Its capital looks across a mighty river at the capital of a much larger neighbour."
+ },
+ "KM": {
+  "aliases": [
+   "comores",
+   "union of the comoros",
+   "comoro islands"
+  ],
+  "animal": {
+   "name": "Coelacanth",
+   "wiki": "West Indian Ocean coelacanth",
+   "status": "associated",
+   "note": "No official national animal known; this \"living fossil\" fish inhabits Comorian waters."
+  },
+  "famous": [
+   "Ylang-ylang perfume oil",
+   "Coelacanth \"living fossil\"",
+   "Mount Karthala volcano",
+   "Vanilla and cloves"
+  ],
+  "landmark": {
+   "name": "Mount Karthala",
+   "wiki": "Mount Karthala"
+  },
+  "dish": {
+   "name": "Pilaou (spiced rice)",
+   "wiki": "Pilaf"
+  },
+  "fact": "The coelacanth, a fish once thought extinct for some 66 million years, lives in the deep sea here.",
+  "hint": "Perfume isles in the Indian Ocean where a \"living fossil\" fish swims."
+ },
+ "CV": {
+  "aliases": [
+   "cabo verde",
+   "republic of cabo verde"
+  ],
+  "animal": {
+   "name": "Loggerhead sea turtle",
+   "wiki": "Loggerhead sea turtle",
+   "status": "associated",
+   "note": "No official national animal known; the islands are a major loggerhead nesting site."
+  },
+  "famous": [
+   "Morna music",
+   "Cesária Évora",
+   "Nesting sea turtles",
+   "Pico do Fogo volcano"
+  ],
+  "landmark": {
+   "name": "Pico do Fogo",
+   "wiki": "Pico do Fogo"
+  },
+  "dish": {
+   "name": "Cachupa",
+   "wiki": "Cachupa"
+  },
+  "fact": "Villagers grow wine grapes in volcanic ash inside the crater of Fogo, an active volcano.",
+  "hint": "Atlantic volcanic islands that gave the world morna and Cesária Évora."
+ },
+ "DJ": {
+  "aliases": [
+   "french somaliland",
+   "republic of djibouti"
+  ],
+  "animal": {
+   "name": "Whale shark",
+   "wiki": "Whale shark",
+   "status": "associated",
+   "note": "No official national animal known; whale sharks gather in the Gulf of Tadjoura each winter."
+  },
+  "famous": [
+   "Lake Assal salt flats",
+   "Whale shark snorkelling",
+   "Lake Abbe limestone chimneys",
+   "Red Sea coral reefs"
+  ],
+  "landmark": {
+   "name": "Lake Assal",
+   "wiki": "Lake Assal (Djibouti)"
+  },
+  "dish": {
+   "name": "Skoudehkaris (spiced rice)",
+   "wiki": "Bariis iskukaris"
+  },
+  "fact": "Lake Assal, about 155 metres below sea level, is the lowest point in Africa and far saltier than the ocean.",
+  "hint": "Tiny Horn of Africa nation with the lowest point on the continent."
+ },
+ "DZ": {
+  "aliases": [
+   "algerie",
+   "algérie",
+   "people's democratic republic of algeria"
+  ],
+  "animal": {
+   "name": "Fennec fox",
+   "wiki": "Fennec fox",
+   "status": "traditional",
+   "note": "This big-eared desert fox is a popular symbol; the football team is nicknamed the Fennecs."
+  },
+  "famous": [
+   "Sahara dunes",
+   "Tassili n'Ajjer rock art",
+   "Raï music",
+   "Roman ruins of Timgad"
+  ],
+  "landmark": {
+   "name": "Timgad",
+   "wiki": "Timgad"
+  },
+  "dish": {
+   "name": "Couscous",
+   "wiki": "Couscous"
+  },
+  "fact": "It is the largest country in Africa, and the Sahara covers more than four-fifths of it.",
+  "hint": "The largest country in Africa, birthplace of raï music."
+ },
+ "EG": {
+  "aliases": [
+   "misr",
+   "arab republic of egypt"
+  ],
+  "animal": {
+   "name": "Steppe eagle",
+   "wiki": "Steppe eagle",
+   "status": "traditional",
+   "note": "Often listed as the national bird; the coat of arms shows the stylised Eagle of Saladin."
+  },
+  "famous": [
+   "Pyramids of Giza",
+   "The Nile",
+   "Tutankhamun's treasures",
+   "Hieroglyphs"
+  ],
+  "landmark": {
+   "name": "Pyramids of Giza",
+   "wiki": "Giza pyramid complex"
+  },
+  "dish": {
+   "name": "Koshary",
+   "wiki": "Koshary"
+  },
+  "fact": "The Great Pyramid was the tallest human-made structure on Earth for more than 3,700 years.",
+  "hint": "Land of pharaohs, where a sphinx keeps watch beside ancient tombs."
+ },
+ "ER": {
+  "aliases": [
+   "state of eritrea",
+   "ertra"
+  ],
+  "animal": {
+   "name": "Dromedary camel",
+   "wiki": "Dromedary",
+   "status": "traditional",
+   "note": "A camel stands at the centre of the national emblem adopted in 1993."
+  },
+  "famous": [
+   "Asmara's modernist buildings",
+   "Dahlak Archipelago",
+   "Cycling champions",
+   "Coffee ceremonies"
+  ],
+  "landmark": {
+   "name": "Fiat Tagliero Building",
+   "wiki": "Fiat Tagliero Building"
+  },
+  "dish": {
+   "name": "Zigni",
+   "wiki": "Zigni"
+  },
+  "fact": "A 1938 petrol station here is shaped like an aeroplane, with long concrete wings and no supporting pillars.",
+  "hint": "Cycling-mad Red Sea nation with an Art Deco capital in the highlands."
+ },
+ "ET": {
+  "aliases": [
+   "abyssinia"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The lion is a long-standing symbol of Ethiopia, linked to the historic Lion of Judah."
+  },
+  "famous": [
+   "Birthplace of coffee",
+   "Lalibela rock-hewn churches",
+   "\"Lucy\" fossil",
+   "Distance running legends"
+  ],
+  "landmark": {
+   "name": "Church of Saint George, Lalibela",
+   "wiki": "Church of Saint George, Lalibela"
+  },
+  "dish": {
+   "name": "Doro wat",
+   "wiki": "Wat (food)"
+  },
+  "fact": "Its calendar has 13 months and runs seven to eight years behind the Gregorian calendar.",
+  "hint": "Coffee's birthplace, where the calendar has 13 months."
+ },
+ "GA": {
+  "aliases": [
+   "gabonese republic"
+  ],
+  "animal": {
+   "name": "Black panther",
+   "wiki": "Black panther",
+   "status": "traditional",
+   "note": "Two black panthers support the coat of arms; the football team is the Panthers."
+  },
+  "famous": [
+   "Vast rainforests",
+   "Surfing hippos of Loango",
+   "Lopé National Park",
+   "Bwiti masks and music"
+  ],
+  "landmark": {
+   "name": "Lopé National Park",
+   "wiki": "Lopé National Park"
+  },
+  "dish": {
+   "name": "Nyembwe chicken",
+   "wiki": "Moambe chicken"
+  },
+  "fact": "At Oklo, natural nuclear reactors ran underground about 2 billion years ago.",
+  "hint": "Nearly nine-tenths rainforest, on the Equator, with natural nuclear reactors."
+ },
+ "GH": {
+  "aliases": [
+   "gold coast",
+   "republic of ghana"
+  ],
+  "animal": {
+   "name": "Tawny eagle",
+   "wiki": "Tawny eagle",
+   "status": "traditional",
+   "note": "Two golden tawny eagles support the shield on the coat of arms."
+  },
+  "famous": [
+   "Kente cloth",
+   "Lake Volta",
+   "Cocoa",
+   "Highlife music"
+  ],
+  "landmark": {
+   "name": "Larabanga Mosque",
+   "wiki": "Larabanga Mosque"
+  },
+  "dish": {
+   "name": "Waakye",
+   "wiki": "Waakye"
+  },
+  "fact": "Lake Volta, created by a dam in the 1960s, is the largest artificial lake in the world by surface area.",
+  "hint": "Home of kente cloth, highlife music and colourful fantasy coffins."
+ },
+ "GN": {
+  "aliases": [
+   "guinea-conakry",
+   "guinea conakry",
+   "french guinea",
+   "republic of guinea",
+   "guinee",
+   "guinée"
+  ],
+  "animal": {
+   "name": "African forest elephant",
+   "wiki": "African forest elephant",
+   "status": "traditional",
+   "note": "The elephant is a national symbol; the football team is Syli National, from the Susu word."
+  },
+  "famous": [
+   "Fouta Djallon highlands",
+   "Djembe drumming",
+   "Mount Nimba",
+   "Source of the Niger River"
+  ],
+  "landmark": {
+   "name": "Mount Nimba Strict Nature Reserve",
+   "wiki": "Mount Nimba Strict Nature Reserve"
+  },
+  "dish": {
+   "name": "Kansiyé (peanut stew)",
+   "wiki": "Peanut stew"
+  },
+  "fact": "Three great West African rivers, the Niger, Senegal and Gambia, all rise in its highlands.",
+  "hint": "Highland \"water tower of West Africa\" with huge bauxite reserves."
+ },
+ "GM": {
+  "aliases": [
+   "gambia",
+   "the gambia",
+   "republic of the gambia"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "Two lions support the coat of arms; some lists name the spotted hyena instead."
+  },
+  "famous": [
+   "River wildlife cruises",
+   "Birdwatching",
+   "Senegambian stone circles",
+   "Kora music"
+  ],
+  "landmark": {
+   "name": "Senegambian stone circles",
+   "wiki": "Senegambian stone circles"
+  },
+  "dish": {
+   "name": "Domoda",
+   "wiki": "Domoda"
+  },
+  "fact": "The smallest country on mainland Africa, it is a strip along a river, under 50 km across at its widest.",
+  "hint": "Mainland Africa's smallest country hugs the banks of a single river."
+ },
+ "GW": {
+  "aliases": [
+   "guinea bissau",
+   "portuguese guinea",
+   "guine-bissau",
+   "guiné-bissau"
+  ],
+  "animal": {
+   "name": "Hippopotamus",
+   "wiki": "Hippopotamus",
+   "status": "associated",
+   "note": "No official national animal known; rare saltwater-going hippos live around Orango island."
+  },
+  "famous": [
+   "Bijagós Islands",
+   "Saltwater hippos",
+   "Cashew nuts",
+   "Gumbe music"
+  ],
+  "landmark": {
+   "name": "Bijagós Islands",
+   "wiki": "Bijagós Islands"
+  },
+  "dish": {
+   "name": "Caldo de mancarra (peanut stew)",
+   "wiki": "Peanut stew"
+  },
+  "fact": "On Orango island, hippos swim in the sea as well as in freshwater lagoons.",
+  "hint": "Portuguese-speaking cashew grower with 80-plus islands and sea-going hippos."
+ },
+ "GQ": {
+  "aliases": [
+   "spanish guinea",
+   "guinea ecuatorial",
+   "eq guinea"
+  ],
+  "animal": {
+   "name": "Drill",
+   "wiki": "Drill (animal)",
+   "status": "associated",
+   "note": "No official national animal known; Bioko island is a stronghold for this rare monkey."
+  },
+  "famous": [
+   "Bioko's volcanic peaks",
+   "Rare drill monkeys",
+   "Ureca turtle beaches",
+   "Monte Alén rainforest"
+  ],
+  "landmark": {
+   "name": "Pico Basilé",
+   "wiki": "Pico Basilé"
+  },
+  "dish": {
+   "name": "Pepesup (spicy fish soup)",
+   "wiki": "Peppersoup"
+  },
+  "fact": "It is the only sovereign African state where Spanish is an official language.",
+  "hint": "The only African nation with Spanish as an official language."
+ },
+ "KE": {
+  "aliases": [
+   "republic of kenya"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "Two lions holding spears support the shield on the coat of arms."
+  },
+  "famous": [
+   "Maasai Mara safaris",
+   "Champion distance runners",
+   "Great Rift Valley",
+   "Tea and coffee"
+  ],
+  "landmark": {
+   "name": "Mount Kenya",
+   "wiki": "Mount Kenya"
+  },
+  "dish": {
+   "name": "Nyama choma",
+   "wiki": "Nyama choma"
+  },
+  "fact": "Wild lions and rhinos live in a national park only about 7 km from the centre of its capital city.",
+  "hint": "Great migration safaris, Maasai culture and marathon champions."
+ },
+ "LR": {
+  "aliases": [
+   "republic of liberia"
+  ],
+  "animal": {
+   "name": "Pygmy hippopotamus",
+   "wiki": "Pygmy hippopotamus",
+   "status": "associated",
+   "note": "No official national animal confirmed; most wild pygmy hippos live in Liberian forests."
+  },
+  "famous": [
+   "Pygmy hippos",
+   "Surfing at Robertsport",
+   "Sapo rainforest",
+   "Football star George Weah"
+  ],
+  "landmark": {
+   "name": "Providence Island",
+   "wiki": "Providence Island, Liberia"
+  },
+  "dish": {
+   "name": "Jollof rice",
+   "wiki": "Jollof rice"
+  },
+  "fact": "It is Africa's oldest republic, having declared independence in 1847.",
+  "hint": "Africa's oldest republic, whose flag has a single white star."
+ },
+ "LS": {
+  "aliases": [
+   "basutoland",
+   "kingdom of lesotho"
+  ],
+  "animal": {
+   "name": "Basotho pony",
+   "wiki": "Basuto Pony",
+   "status": "traditional",
+   "note": "Two Basotho horses support the coat of arms; some lists name the black rhinoceros."
+  },
+  "famous": [
+   "Mokorotlo hats",
+   "Basotho blankets",
+   "Pony trekking",
+   "Maletsunyane Falls"
+  ],
+  "landmark": {
+   "name": "Maletsunyane Falls",
+   "wiki": "Maletsunyane Falls"
+  },
+  "dish": {
+   "name": "Papa (maize porridge)",
+   "wiki": "Ugali"
+  },
+  "fact": "It is the only independent country in the world lying entirely above 1,000 metres in elevation.",
+  "hint": "The \"Kingdom in the Sky\", completely surrounded by one other country."
+ },
+ "LY": {
+  "aliases": [
+   "state of libya",
+   "libyan arab jamahiriya"
+  ],
+  "animal": {
+   "name": "Dorcas gazelle",
+   "wiki": "Dorcas gazelle",
+   "status": "associated",
+   "note": "No agreed national animal: lists variously say lion, hawk or eagle. This gazelle is native."
+  },
+  "famous": [
+   "Leptis Magna Roman ruins",
+   "Tadrart Acacus rock art",
+   "Sahara oases",
+   "Ghadames old town"
+  ],
+  "landmark": {
+   "name": "Leptis Magna",
+   "wiki": "Leptis Magna"
+  },
+  "dish": {
+   "name": "Bazeen",
+   "wiki": "Bazin (bread)"
+  },
+  "fact": "Its Great Man-Made River, among the largest irrigation projects ever built, pipes water from under the Sahara.",
+  "hint": "Mediterranean desert nation with the grand Roman ruins of Leptis Magna."
+ }
+}

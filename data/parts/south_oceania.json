@@ -1,0 +1,712 @@
+{
+ "AR": {
+  "aliases": [
+   "argentine republic",
+   "argentine"
+  ],
+  "animal": {
+   "name": "Rufous hornero",
+   "wiki": "Rufous hornero",
+   "status": "traditional",
+   "note": "Picked as the national bird in a 1928 newspaper poll; it builds oven-shaped mud nests."
+  },
+  "famous": [
+   "Tango",
+   "Patagonia",
+   "Football legends",
+   "Malbec wine"
+  ],
+  "landmark": {
+   "name": "Perito Moreno Glacier",
+   "wiki": "Perito Moreno Glacier"
+  },
+  "dish": {
+   "name": "Asado",
+   "wiki": "Asado"
+  },
+  "fact": "Aconcagua, at about 6,961 m, is the highest mountain on Earth outside Asia.",
+  "hint": "Tango dancers, gauchos and a glacier that keeps on cracking"
+ },
+ "BO": {
+  "aliases": [
+   "plurinational state of bolivia"
+  ],
+  "animal": {
+   "name": "Andean condor",
+   "wiki": "Andean condor",
+   "status": "traditional",
+   "note": "This giant Andean vulture perches on top of the national coat of arms."
+  },
+  "famous": [
+   "Salar de Uyuni",
+   "Lake Titicaca",
+   "Llamas and alpacas",
+   "Oruro Carnival"
+  ],
+  "landmark": {
+   "name": "Salar de Uyuni",
+   "wiki": "Salar de Uyuni"
+  },
+  "dish": {
+   "name": "Salteña",
+   "wiki": "Salteña"
+  },
+  "fact": "Salar de Uyuni is the largest salt flat in the world, covering roughly 10,000 square km.",
+  "hint": "Landlocked and lofty, with a salt desert that becomes a giant mirror"
+ },
+ "BR": {
+  "aliases": [
+   "brasil"
+  ],
+  "animal": {
+   "name": "Rufous-bellied thrush",
+   "wiki": "Rufous-bellied thrush",
+   "status": "official",
+   "note": "Known locally as the sabiá-laranjeira, this songbird was named national bird in 2002."
+  },
+  "famous": [
+   "Rio Carnival",
+   "Amazon rainforest",
+   "Samba and bossa nova",
+   "Five men's World Cup titles"
+  ],
+  "landmark": {
+   "name": "Christ the Redeemer",
+   "wiki": "Christ the Redeemer (statue)"
+  },
+  "dish": {
+   "name": "Feijoada",
+   "wiki": "Feijoada (Brazilian dish)"
+  },
+  "fact": "It borders every country in South America except Chile and Ecuador.",
+  "hint": "Samba, giant rainforest and a very famous beach called Copacabana"
+ },
+ "CL": {
+  "aliases": [],
+  "animal": {
+   "name": "South Andean deer (huemul)",
+   "wiki": "South Andean deer",
+   "status": "traditional",
+   "note": "The huemul stands beside the Andean condor on the national coat of arms."
+  },
+  "famous": [
+   "Atacama Desert",
+   "Easter Island moai",
+   "World-class stargazing",
+   "Patagonian peaks"
+  ],
+  "landmark": {
+   "name": "Torres del Paine",
+   "wiki": "Torres del Paine National Park"
+  },
+  "dish": {
+   "name": "Pastel de choclo",
+   "wiki": "Pastel de choclo"
+  },
+  "fact": "The Chinchorro people made mummies here about 7,000 years ago, long before ancient Egypt did.",
+  "hint": "A super-skinny land with a bone-dry desert and faraway stone heads"
+ },
+ "CO": {
+  "aliases": [
+   "columbia",
+   "republic of colombia"
+  ],
+  "animal": {
+   "name": "Andean condor",
+   "wiki": "Andean condor",
+   "status": "traditional",
+   "note": "The national bird spreads its wings at the top of the coat of arms."
+  },
+  "famous": [
+   "Coffee",
+   "Emeralds",
+   "Cumbia music",
+   "Butterflies and orchids"
+  ],
+  "landmark": {
+   "name": "Caño Cristales",
+   "wiki": "Caño Cristales"
+  },
+  "dish": {
+   "name": "Bandeja paisa",
+   "wiki": "Bandeja paisa"
+  },
+  "fact": "It has more bird species than any other country: over 1,900 have been recorded.",
+  "hint": "Coffee hills, emeralds and a river that blushes red and pink"
+ },
+ "EC": {
+  "aliases": [],
+  "animal": {
+   "name": "Andean condor",
+   "wiki": "Andean condor",
+   "status": "traditional",
+   "note": "The national bird crowns the coat of arms and has its own national day on 7 July."
+  },
+  "famous": [
+   "Galápagos Islands",
+   "Chocolate and cacao",
+   "Roses",
+   "Volcanoes"
+  ],
+  "landmark": {
+   "name": "Galápagos Islands",
+   "wiki": "Galápagos Islands"
+  },
+  "dish": {
+   "name": "Encebollado",
+   "wiki": "Encebollado"
+  },
+  "fact": "The summit of Chimborazo is the point on Earth's surface farthest from the planet's centre.",
+  "hint": "Giant tortoises roam its islands; a famous line circles it"
+ },
+ "GY": {
+  "aliases": [
+   "british guiana",
+   "co-operative republic of guyana"
+  ],
+  "animal": {
+   "name": "Jaguar",
+   "wiki": "Jaguar",
+   "status": "traditional",
+   "note": "A pair of jaguars supports the shield on the national coat of arms."
+  },
+  "famous": [
+   "Kaieteur Falls",
+   "Pristine rainforest",
+   "Demerara sugar",
+   "Giant water lilies"
+  ],
+  "landmark": {
+   "name": "Kaieteur Falls",
+   "wiki": "Kaieteur Falls"
+  },
+  "dish": {
+   "name": "Pepperpot",
+   "wiki": "Guyanese pepperpot"
+  },
+  "fact": "It is the only country in South America whose official language is English.",
+  "hint": "Cricket, Demerara sugar and a mighty jungle waterfall"
+ },
+ "PE": {
+  "aliases": [],
+  "animal": {
+   "name": "Vicuña",
+   "wiki": "Vicuña",
+   "status": "traditional",
+   "note": "This wild relative of the alpaca appears on the national coat of arms."
+  },
+  "famous": [
+   "Machu Picchu",
+   "Nazca Lines",
+   "Inca heritage",
+   "Alpaca wool"
+  ],
+  "landmark": {
+   "name": "Machu Picchu",
+   "wiki": "Machu Picchu"
+  },
+  "dish": {
+   "name": "Ceviche",
+   "wiki": "Ceviche"
+  },
+  "fact": "Farmers here grow more than 3,000 varieties of potato.",
+  "hint": "Lost Inca city, desert drawings and thousands of potatoes"
+ },
+ "PY": {
+  "aliases": [],
+  "animal": {
+   "name": "Pampas fox",
+   "wiki": "Pampas fox",
+   "status": "traditional",
+   "note": "Widely listed as the national animal; the bare-throated bellbird is the national bird."
+  },
+  "famous": [
+   "Tereré (iced yerba mate)",
+   "Harp music",
+   "Ñandutí lace",
+   "Itaipu Dam"
+  ],
+  "landmark": {
+   "name": "Jesuit ruins of Trinidad",
+   "wiki": "La Santísima Trinidad de Paraná"
+  },
+  "dish": {
+   "name": "Sopa paraguaya",
+   "wiki": "Sopa paraguaya"
+  },
+  "fact": "Its flag has a different emblem on each side, unique among today's national flags.",
+  "hint": "Its \"soup\" is really cornbread, and its flag has two different sides"
+ },
+ "SR": {
+  "aliases": [
+   "surinam",
+   "dutch guiana"
+  ],
+  "animal": {
+   "name": "Blue poison dart frog",
+   "wiki": "Blue poison dart frog",
+   "status": "associated",
+   "note": "No official national animal; this vivid blue frog lives in the southern Sipaliwini savanna."
+  },
+  "famous": [
+   "Vast rainforest",
+   "Wooden colonial buildings",
+   "Blue poison dart frogs",
+   "Kaseko music"
+  ],
+  "landmark": {
+   "name": "Central Suriname Nature Reserve",
+   "wiki": "Central Suriname Nature Reserve"
+  },
+  "dish": {
+   "name": "Pom",
+   "wiki": "Pom (dish)"
+  },
+  "fact": "Forest covers more than 90% of the land, one of the highest shares of any country.",
+  "hint": "The Dutch-speaking corner of South America, nearly all forest"
+ },
+ "UY": {
+  "aliases": [],
+  "animal": {
+   "name": "Southern lapwing (tero)",
+   "wiki": "Southern lapwing",
+   "status": "traditional",
+   "note": "The noisy tero is the popular national bird and gives the rugby team its nickname."
+  },
+  "famous": [
+   "First FIFA World Cup hosts",
+   "Yerba mate",
+   "Candombe drumming",
+   "Punta del Este beaches"
+  ],
+  "landmark": {
+   "name": "Colonia del Sacramento",
+   "wiki": "Colonia del Sacramento"
+  },
+  "dish": {
+   "name": "Chivito",
+   "wiki": "Chivito (sandwich)"
+  },
+  "fact": "It hosted and won the very first FIFA World Cup in 1930.",
+  "hint": "Small, mate-sipping land that lifted the first football World Cup"
+ },
+ "VE": {
+  "aliases": [
+   "bolivarian republic of venezuela"
+  ],
+  "animal": {
+   "name": "Venezuelan troupial",
+   "wiki": "Venezuelan troupial",
+   "status": "official",
+   "note": "This orange and black songbird was declared the national bird in 1958."
+  },
+  "famous": [
+   "Angel Falls",
+   "Catatumbo lightning",
+   "Tabletop tepui mountains",
+   "Joropo music"
+  ],
+  "landmark": {
+   "name": "Angel Falls",
+   "wiki": "Angel Falls"
+  },
+  "dish": {
+   "name": "Arepa",
+   "wiki": "Arepa"
+  },
+  "fact": "Lake Maracaibo has the highest lightning density on Earth, flashing on most nights of the year.",
+  "hint": "Home of the tallest waterfall and nights of endless lightning"
+ },
+ "AU": {
+  "aliases": [
+   "aussie",
+   "oz",
+   "commonwealth of australia"
+  ],
+  "animal": {
+   "name": "Red kangaroo",
+   "wiki": "Red kangaroo",
+   "status": "traditional",
+   "note": "The kangaroo shares the national coat of arms with the emu."
+  },
+  "famous": [
+   "Great Barrier Reef",
+   "Kangaroos and koalas",
+   "Aboriginal art",
+   "Surf beaches"
+  ],
+  "landmark": {
+   "name": "Sydney Opera House",
+   "wiki": "Sydney Opera House"
+  },
+  "dish": {
+   "name": "Lamington",
+   "wiki": "Lamington"
+  },
+  "fact": "Wombats, which live in the wild only here, produce cube-shaped droppings.",
+  "hint": "Hop to a reef, a red rock and a roof shaped like sails"
+ },
+ "FJ": {
+  "aliases": [
+   "republic of fiji",
+   "fiji islands"
+  ],
+  "animal": {
+   "name": "Collared lory",
+   "wiki": "Collared lory",
+   "status": "traditional",
+   "note": "Called the kula, this colourful endemic parrot is widely known as the national bird."
+  },
+  "famous": [
+   "Rugby sevens",
+   "Soft coral diving",
+   "Firewalking",
+   "Warm \"Bula!\" greetings"
+  ],
+  "landmark": {
+   "name": "Sri Siva Subramaniya Temple",
+   "wiki": "Sri Siva Subramaniya Temple"
+  },
+  "dish": {
+   "name": "Kokoda",
+   "wiki": "'Ota 'ika"
+  },
+  "fact": "Its first Olympic medal ever was a gold, won in men's rugby sevens at Rio 2016.",
+  "hint": "Say \"Bula!\" in the home of rugby sevens superstars"
+ },
+ "FM": {
+  "aliases": [
+   "federated states of micronesia",
+   "fsm"
+  ],
+  "animal": {
+   "name": "Reef manta ray",
+   "wiki": "Reef manta ray",
+   "status": "associated",
+   "note": "No national animal is declared; manta rays glide through Yap's channels all year."
+  },
+  "famous": [
+   "Yap's giant stone money",
+   "Chuuk Lagoon diving",
+   "Nan Madol ruins",
+   "Traditional navigation"
+  ],
+  "landmark": {
+   "name": "Nan Madol",
+   "wiki": "Nan Madol"
+  },
+  "dish": {
+   "name": "Sakau (kava)",
+   "wiki": "Kava"
+  },
+  "fact": "On the island of Yap, traditional stone money discs can be taller than a person.",
+  "hint": "Giant stone coins and a ruined city built on coral islets"
+ },
+ "KI": {
+  "aliases": [
+   "gilbert islands",
+   "republic of kiribati"
+  ],
+  "animal": {
+   "name": "Frigatebird",
+   "wiki": "Frigatebird",
+   "status": "traditional",
+   "note": "A golden frigatebird flies over the rising sun on the national flag."
+  },
+  "famous": [
+   "Phoenix Islands",
+   "Coral atolls",
+   "First to greet the new day",
+   "Bonefishing"
+  ],
+  "landmark": {
+   "name": "Phoenix Islands Protected Area",
+   "wiki": "Phoenix Islands Protected Area"
+  },
+  "dish": {
+   "name": "Palusami",
+   "wiki": "Lūʻau (food)"
+  },
+  "fact": "It is the only country with land in all four hemispheres.",
+  "hint": "Atolls so spread out they touch all four hemispheres"
+ },
+ "MH": {
+  "aliases": [
+   "republic of the marshall islands",
+   "marshalls",
+   "rmi"
+  ],
+  "animal": {
+   "name": "Grey reef shark",
+   "wiki": "Grey reef shark",
+   "status": "associated",
+   "note": "No national animal is declared; the waters became a huge shark sanctuary in 2011."
+  },
+  "famous": [
+   "Stick navigation charts",
+   "Outrigger canoes",
+   "Coral atolls",
+   "Woven handicrafts"
+  ],
+  "landmark": {
+   "name": "Majuro Atoll",
+   "wiki": "Majuro"
+  },
+  "dish": {
+   "name": "Roasted breadfruit",
+   "wiki": "Breadfruit"
+  },
+  "fact": "Sailors here mapped ocean swells with charts made of sticks and shells.",
+  "hint": "Pacific atolls where sailors made maps from sticks and shells"
+ },
+ "NR": {
+  "aliases": [
+   "republic of nauru",
+   "pleasant island"
+  ],
+  "animal": {
+   "name": "Great frigatebird",
+   "wiki": "Great frigatebird",
+   "status": "traditional",
+   "note": "A frigatebird appears on the coat of arms, and catching them is an old island tradition."
+  },
+  "famous": [
+   "Tiny island nation",
+   "Coral pinnacles",
+   "Weightlifting",
+   "Frigatebird traditions"
+  ],
+  "landmark": {
+   "name": "Anibare Bay",
+   "wiki": "Anibare Bay"
+  },
+  "dish": {
+   "name": "Coconut fish",
+   "wiki": "'Ota 'ika"
+  },
+  "fact": "It is the only country in the world without an official capital city.",
+  "hint": "One tiny oval island with no official capital"
+ },
+ "NZ": {
+  "aliases": [
+   "aotearoa",
+   "nz"
+  ],
+  "animal": {
+   "name": "Kiwi",
+   "wiki": "Kiwi (bird)",
+   "status": "traditional",
+   "note": "This flightless night bird is so iconic that locals call themselves Kiwis."
+  },
+  "famous": [
+   "Māori culture",
+   "All Blacks rugby",
+   "Lord of the Rings scenery",
+   "Kiwi birds"
+  ],
+  "landmark": {
+   "name": "Milford Sound",
+   "wiki": "Milford Sound"
+  },
+  "dish": {
+   "name": "Hāngī",
+   "wiki": "Hāngī"
+  },
+  "fact": "In 1893 it became the first self-governing country where women could vote nationally.",
+  "hint": "Hobbits, haka and a shy bird that cannot fly"
+ },
+ "PW": {
+  "aliases": [
+   "belau",
+   "republic of palau"
+  ],
+  "animal": {
+   "name": "Palau fruit dove",
+   "wiki": "Palau fruit dove",
+   "status": "traditional",
+   "note": "Known locally as the biib, this endemic dove is widely called the national bird."
+  },
+  "famous": [
+   "Jellyfish Lake",
+   "Rock Islands",
+   "World-class diving",
+   "Ocean conservation"
+  ],
+  "landmark": {
+   "name": "Rock Islands",
+   "wiki": "Rock Islands"
+  },
+  "dish": {
+   "name": "Demok (taro leaf soup)",
+   "wiki": "Taro"
+  },
+  "fact": "In 2009 it created the world's first national shark sanctuary.",
+  "hint": "Swim with golden jellyfish among mushroom-shaped islets"
+ },
+ "PG": {
+  "aliases": [
+   "png"
+  ],
+  "animal": {
+   "name": "Raggiana bird-of-paradise",
+   "wiki": "Raggiana bird-of-paradise",
+   "status": "official",
+   "note": "This bird is the centrepiece of the national emblem and also flies on the flag."
+  },
+  "famous": [
+   "Birds-of-paradise",
+   "Over 800 languages",
+   "Highland sing-sing festivals",
+   "Kokoda Track"
+  ],
+  "landmark": {
+   "name": "Mount Wilhelm",
+   "wiki": "Mount Wilhelm"
+  },
+  "dish": {
+   "name": "Mumu",
+   "wiki": "Earth oven"
+  },
+  "fact": "More than 800 languages are spoken here, the most of any country.",
+  "hint": "Over 800 languages and dazzling birds-of-paradise"
+ },
+ "SB": {
+  "aliases": [
+   "solomons",
+   "solomon"
+  ],
+  "animal": {
+   "name": "Solomon Islands skink",
+   "wiki": "Solomon Islands skink",
+   "status": "associated",
+   "note": "No national animal is declared; this native lizard is one of the largest skinks alive."
+  },
+  "famous": [
+   "Marovo Lagoon",
+   "Panpipe music",
+   "Shell money",
+   "Reef diving"
+  ],
+  "landmark": {
+   "name": "East Rennell",
+   "wiki": "East Rennell"
+  },
+  "dish": {
+   "name": "Cassava pudding",
+   "wiki": "Cassava cake"
+  },
+  "fact": "Rennell Island is one of the largest raised coral atolls in the world, second in area only to Lifou in New Caledonia.",
+  "hint": "Panpipes, shell money and islands named after a wise king"
+ },
+ "TO": {
+  "aliases": [
+   "kingdom of tonga",
+   "friendly islands"
+  ],
+  "animal": {
+   "name": "Humpback whale",
+   "wiki": "Humpback whale",
+   "status": "associated",
+   "note": "No national animal is declared; humpbacks come here to breed from about July to October."
+  },
+  "famous": [
+   "Swimming with whales",
+   "Tapa cloth",
+   "Polynesian monarchy",
+   "Rugby"
+  ],
+  "landmark": {
+   "name": "Haʻamonga ʻa Maui",
+   "wiki": "Haʻamonga ʻa Maui"
+  },
+  "dish": {
+   "name": "'Ota 'ika",
+   "wiki": "'Ota 'ika"
+  },
+  "fact": "It is one of the few countries where people can legally swim with humpback whales.",
+  "hint": "A Pacific kingdom where humpback whales come to breed."
+ },
+ "TV": {
+  "aliases": [
+   "ellice islands"
+  ],
+  "animal": {
+   "name": "Green sea turtle",
+   "wiki": "Green sea turtle",
+   "status": "associated",
+   "note": "No national animal is declared; green turtles feed and nest around the atolls."
+  },
+  "famous": [
+   "The .tv web domain",
+   "Fatele dancing",
+   "Coral atolls",
+   "Colourful postage stamps"
+  ],
+  "landmark": {
+   "name": "Tepuka islet",
+   "wiki": "Tepuka"
+  },
+  "dish": {
+   "name": "Pulaka",
+   "wiki": "Pulaka"
+  },
+  "fact": "The country earns millions of dollars a year from its internet ending, .tv.",
+  "hint": "Tiny atolls whose web address is a hit with streamers"
+ },
+ "VU": {
+  "aliases": [
+   "new hebrides",
+   "republic of vanuatu"
+  ],
+  "animal": {
+   "name": "Dugong",
+   "wiki": "Dugong",
+   "status": "associated",
+   "note": "No national animal is declared; gentle dugongs graze on seagrass around the islands."
+  },
+  "famous": [
+   "Pentecost land diving",
+   "Mount Yasur volcano",
+   "Sand drawing",
+   "Blue holes"
+  ],
+  "landmark": {
+   "name": "Mount Yasur",
+   "wiki": "Mount Yasur"
+  },
+  "dish": {
+   "name": "Laplap",
+   "wiki": "Laplap"
+  },
+  "fact": "It has an underwater post office where divers can mail waterproof postcards.",
+  "hint": "Land divers leap from towers near a glowing volcano"
+ },
+ "WS": {
+  "aliases": [
+   "western samoa",
+   "independent state of samoa"
+  ],
+  "animal": {
+   "name": "Tooth-billed pigeon (manumea)",
+   "wiki": "Tooth-billed pigeon",
+   "status": "traditional",
+   "note": "The rare manumea is known as the national bird and appears on banknotes."
+  },
+  "famous": [
+   "Traditional tatau tattooing",
+   "Siva dance",
+   "Fire knife dancing",
+   "Rugby"
+  ],
+  "landmark": {
+   "name": "Lalomanu Beach",
+   "wiki": "Lalomanu"
+  },
+  "dish": {
+   "name": "Palusami",
+   "wiki": "Lūʻau (food)"
+  },
+  "fact": "It skipped 30 December 2011 entirely by moving across the International Date Line.",
+  "hint": "These Polynesian islands once skipped a whole day"
+ }
+}

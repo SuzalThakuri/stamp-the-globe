@@ -1,0 +1,644 @@
+{
+ "AL": {
+  "aliases": [
+   "shqiperia",
+   "shqiperi"
+  ],
+  "animal": {
+   "name": "Golden eagle",
+   "wiki": "Golden eagle",
+   "status": "traditional",
+   "note": "A black double-headed eagle spreads its wings across the national flag."
+  },
+  "famous": [
+   "Ottoman hill towns",
+   "Riviera beaches",
+   "Mother Teresa's heritage",
+   "The Accursed Mountains"
+  ],
+  "landmark": {
+   "name": "Berat's old town",
+   "wiki": "Berat"
+  },
+  "dish": {
+   "name": "Tavë kosi",
+   "wiki": "Tavë kosi"
+  },
+  "fact": "Locals call their country Shqipëri, popularly interpreted as \"Land of the Eagles\".",
+  "hint": "Balkan \"Land of the Eagles\" facing the heel of Italy's boot."
+ },
+ "AD": {
+  "aliases": [
+   "principality of andorra"
+  ],
+  "animal": {
+   "name": "Pyrenean chamois",
+   "wiki": "Pyrenean chamois",
+   "status": "associated",
+   "note": "No national animal is declared; this agile mountain goat-antelope, the isard, is a local icon."
+  },
+  "famous": [
+   "Pyrenees ski resorts",
+   "Duty-free shopping",
+   "Romanesque churches",
+   "Mountain hiking trails"
+  ],
+  "landmark": {
+   "name": "Sant Joan de Caselles church",
+   "wiki": "Sant Joan de Caselles"
+  },
+  "dish": {
+   "name": "Trinxat",
+   "wiki": "Trinxat"
+  },
+  "fact": "It has two heads of state at once: the President of France and the Bishop of Urgell in Spain.",
+  "hint": "Tiny Pyrenees principality with two princes, great skiing and no airport."
+ },
+ "AT": {
+  "aliases": [
+   "osterreich",
+   "oesterreich"
+  ],
+  "animal": {
+   "name": "Eagle",
+   "wiki": "White-tailed eagle",
+   "status": "traditional",
+   "note": "The federal eagle, a heraldic bird rather than one exact species, fills the coat of arms."
+  },
+  "famous": [
+   "Mozart and classical music",
+   "Alpine skiing",
+   "Viennese coffee houses",
+   "Sachertorte"
+  ],
+  "landmark": {
+   "name": "Schönbrunn Palace",
+   "wiki": "Schönbrunn Palace"
+  },
+  "dish": {
+   "name": "Wiener schnitzel",
+   "wiki": "Wiener schnitzel"
+  },
+  "fact": "The zoo at Schönbrunn Palace opened in 1752 and is the oldest zoo still operating in the world.",
+  "hint": "Alpine land of Mozart, waltzes and The Sound of Music."
+ },
+ "BE": {
+  "aliases": [
+   "belgie",
+   "belgique",
+   "belgien"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The golden heraldic lion, Leo Belgicus, stands on the national coat of arms."
+  },
+  "famous": [
+   "Chocolate",
+   "Waffles",
+   "Tintin and the Smurfs",
+   "Hundreds of beer styles"
+  ],
+  "landmark": {
+   "name": "Atomium",
+   "wiki": "Atomium"
+  },
+  "dish": {
+   "name": "Belgian waffle",
+   "wiki": "Belgian waffle"
+  },
+  "fact": "The saxophone was invented by Adolphe Sax, who was born in the riverside town of Dinant.",
+  "hint": "Home of Tintin, the Smurfs, pralines and a giant model of an iron crystal."
+ },
+ "BG": {
+  "aliases": [
+   "balgaria"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "Lions have long been a heraldic emblem here, and three appear on the coat of arms."
+  },
+  "famous": [
+   "Rose oil",
+   "Yogurt",
+   "Black Sea beaches",
+   "Thracian treasures"
+  ],
+  "landmark": {
+   "name": "Rila Monastery",
+   "wiki": "Rila Monastery"
+  },
+  "dish": {
+   "name": "Banitsa",
+   "wiki": "Banitsa"
+  },
+  "fact": "Gold ornaments found near Varna are over 6,000 years old, among the oldest worked gold ever found.",
+  "hint": "Balkan rose-oil producer where a nod traditionally means \"no\"."
+ },
+ "BA": {
+  "aliases": [
+   "bosnia",
+   "bosnia herzegovina",
+   "bih",
+   "bosna i hercegovina"
+  ],
+  "animal": {
+   "name": "Tornjak",
+   "wiki": "Tornjak",
+   "status": "associated",
+   "note": "No national animal is declared; this fluffy mountain sheepdog is a much-loved native breed."
+  },
+  "famous": [
+   "Mostar's bridge divers",
+   "Copper coffee sets",
+   "Emerald rivers and rafting",
+   "Sarajevo Film Festival"
+  ],
+  "landmark": {
+   "name": "Stari Most",
+   "wiki": "Stari Most"
+  },
+  "dish": {
+   "name": "Ćevapi",
+   "wiki": "Ćevapi"
+  },
+  "fact": "Perućica, in Sutjeska National Park, is one of the last remaining primeval forests in Europe.",
+  "hint": "Divers leap from a famous arched stone bridge in this Balkan country."
+ },
+ "BY": {
+  "aliases": [
+   "belorussia",
+   "byelorussia"
+  ],
+  "animal": {
+   "name": "European bison",
+   "wiki": "European bison",
+   "status": "traditional",
+   "note": "Europe's heaviest land animal roams the ancient Belovezhskaya Pushcha forest."
+  },
+  "famous": [
+   "Ancient bison forests",
+   "Mir and Nesvizh castles",
+   "Flax and linen",
+   "Thousands of lakes"
+  ],
+  "landmark": {
+   "name": "Mir Castle",
+   "wiki": "Mir Castle Complex"
+  },
+  "dish": {
+   "name": "Draniki (potato pancakes)",
+   "wiki": "Potato pancake"
+  },
+  "fact": "Forests cover around 40% of the country, and it has more than 10,000 lakes.",
+  "hint": "Landlocked land of bison forests and potato pancakes, east of Poland."
+ },
+ "CH": {
+  "aliases": [
+   "schweiz",
+   "suisse",
+   "svizzera",
+   "swiss confederation"
+  ],
+  "animal": {
+   "name": "Alpine ibex",
+   "wiki": "Alpine ibex",
+   "status": "associated",
+   "note": "No national animal is declared; this great-horned climber is an icon of the high Alps."
+  },
+  "famous": [
+   "Chocolate",
+   "Precision watches",
+   "Scenic mountain trains",
+   "Alpine cheese"
+  ],
+  "landmark": {
+   "name": "Matterhorn",
+   "wiki": "Matterhorn"
+  },
+  "dish": {
+   "name": "Cheese fondue",
+   "wiki": "Fondue"
+  },
+  "fact": "Its flag is square; the only other sovereign state with a square flag is Vatican City.",
+  "hint": "Four national languages, plenty of peaks and a square flag."
+ },
+ "CY": {
+  "aliases": [
+   "kypros",
+   "kibris"
+  ],
+  "animal": {
+   "name": "Cyprus mouflon",
+   "wiki": "Cyprus mouflon",
+   "status": "traditional",
+   "note": "This shy wild sheep lives in the island's Troodos and Paphos forests and nowhere else."
+  },
+  "famous": [
+   "Halloumi cheese",
+   "Aphrodite legends",
+   "Sandy beaches",
+   "Roman mosaics in Paphos"
+  ],
+  "landmark": {
+   "name": "Petra tou Romiou (Aphrodite's Rock)",
+   "wiki": "Petra tou Romiou"
+  },
+  "dish": {
+   "name": "Halloumi",
+   "wiki": "Halloumi"
+  },
+  "fact": "Commandaria, a sweet wine made here, is often called the oldest named wine still in production.",
+  "hint": "Mediterranean island said to be the birthplace of Aphrodite."
+ },
+ "CZ": {
+  "aliases": [
+   "czechia",
+   "czech",
+   "cesko",
+   "ceska republika",
+   "czech republic"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The heraldic lion of Bohemia, shown with two tails, stars on the coat of arms."
+  },
+  "famous": [
+   "Pilsner beer",
+   "Bohemian crystal",
+   "Fairy-tale castles",
+   "The word \"robot\""
+  ],
+  "landmark": {
+   "name": "Charles Bridge",
+   "wiki": "Charles Bridge"
+  },
+  "dish": {
+   "name": "Svíčková",
+   "wiki": "Svíčková"
+  },
+  "fact": "The sugar cube was invented in the town of Dačice in the 1840s by Jakub Kryštof Rad.",
+  "hint": "Birthplace of pilsner beer, soft contact lenses and the word \"robot\"."
+ },
+ "DE": {
+  "aliases": [
+   "deutschland",
+   "federal republic of germany"
+  ],
+  "animal": {
+   "name": "Eagle",
+   "wiki": "Golden eagle",
+   "status": "traditional",
+   "note": "The federal eagle, or Bundesadler, is a stylised bird and the country's best-known emblem."
+  },
+  "famous": [
+   "Oktoberfest",
+   "Car engineering",
+   "Christmas markets",
+   "Beethoven and Bach"
+  ],
+  "landmark": {
+   "name": "Neuschwanstein Castle",
+   "wiki": "Neuschwanstein Castle"
+  },
+  "dish": {
+   "name": "Bratwurst",
+   "wiki": "Bratwurst"
+  },
+  "fact": "Its bakers have registered more than 3,000 varieties of bread.",
+  "hint": "Land of Oktoberfest, autobahns, Beethoven and fairy-tale Neuschwanstein."
+ },
+ "DK": {
+  "aliases": [
+   "danmark"
+  ],
+  "animal": {
+   "name": "Mute swan",
+   "wiki": "Mute swan",
+   "status": "traditional",
+   "note": "The national bird stars in Hans Christian Andersen's tale The Ugly Duckling."
+  },
+  "famous": [
+   "LEGO bricks",
+   "Hygge",
+   "Hans Christian Andersen",
+   "Cycling culture"
+  ],
+  "landmark": {
+   "name": "Nyhavn",
+   "wiki": "Nyhavn"
+  },
+  "dish": {
+   "name": "Smørrebrød",
+   "wiki": "Smørrebrød"
+  },
+  "fact": "Its flag, the Dannebrog, is recognised as the oldest continuously used national flag.",
+  "hint": "Birthplace of LEGO, hygge and The Little Mermaid."
+ },
+ "ES": {
+  "aliases": [
+   "espana"
+  ],
+  "animal": {
+   "name": "Bull",
+   "wiki": "Spanish Fighting Bull",
+   "status": "traditional",
+   "note": "The bull is a popular unofficial emblem, seen in giant roadside silhouettes."
+  },
+  "famous": [
+   "Flamenco",
+   "Tapas",
+   "Gaudí's architecture",
+   "La Tomatina festival"
+  ],
+  "landmark": {
+   "name": "Sagrada Família",
+   "wiki": "Sagrada Família"
+  },
+  "dish": {
+   "name": "Paella",
+   "wiki": "Paella"
+  },
+  "fact": "Sobrino de Botín in Madrid, open since 1725, is recognised as the world's oldest restaurant.",
+  "hint": "Its anthem has no official words, but its flamenco has plenty of rhythm."
+ },
+ "EE": {
+  "aliases": [
+   "eesti"
+  ],
+  "animal": {
+   "name": "Grey wolf",
+   "wiki": "Wolf",
+   "status": "traditional",
+   "note": "Nature and culture groups chose the wolf as national animal in 2018."
+  },
+  "famous": [
+   "Digital government services",
+   "Medieval Tallinn Old Town",
+   "Song festivals",
+   "Bogs and forests"
+  ],
+  "landmark": {
+   "name": "Tallinn Old Town",
+   "wiki": "Tallinn Old Town"
+  },
+  "dish": {
+   "name": "Mulgipuder (potato-barley mash)",
+   "wiki": "Mulgipuder"
+  },
+  "fact": "In 2005 it became the first country to hold nationwide elections with internet voting.",
+  "hint": "Baltic digital pioneer with e-residency and over 2,000 islands."
+ },
+ "FI": {
+  "aliases": [
+   "suomi"
+  ],
+  "animal": {
+   "name": "Brown bear",
+   "wiki": "Brown bear",
+   "status": "traditional",
+   "note": "The bear, called karhu, is honoured in old myths and the epic Kalevala."
+  },
+  "famous": [
+   "Saunas",
+   "Northern Lights",
+   "Santa's village in Lapland",
+   "The Moomins"
+  ],
+  "landmark": {
+   "name": "Suomenlinna sea fortress",
+   "wiki": "Suomenlinna"
+  },
+  "dish": {
+   "name": "Karelian pasty",
+   "wiki": "Karelian pasty"
+  },
+  "fact": "It has around three million saunas for about 5.6 million people.",
+  "hint": "Land of the Moomins, saunas and Santa's Arctic village."
+ },
+ "FR": {
+  "aliases": [
+   "la france"
+  ],
+  "animal": {
+   "name": "Gallic rooster",
+   "wiki": "Chicken",
+   "status": "traditional",
+   "note": "The proud rooster appears on national sports shirts and village monuments."
+  },
+  "famous": [
+   "Haute couture fashion",
+   "The Louvre",
+   "Cheese and baguettes",
+   "The Tour de France"
+  ],
+  "landmark": {
+   "name": "Eiffel Tower",
+   "wiki": "Eiffel Tower"
+  },
+  "dish": {
+   "name": "Croissant",
+   "wiki": "Croissant"
+  },
+  "fact": "Counting its overseas territories, it spans 12 time zones, more than any other country.",
+  "hint": "Cyclists race for a yellow jersey here every July."
+ },
+ "GB": {
+  "aliases": [
+   "uk",
+   "great britain",
+   "britain",
+   "gb"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The lion represents England on the royal arms, beside Scotland's unicorn."
+  },
+  "famous": [
+   "The Beatles",
+   "Shakespeare",
+   "Afternoon tea",
+   "Premier League football"
+  ],
+  "landmark": {
+   "name": "Big Ben",
+   "wiki": "Big Ben"
+  },
+  "dish": {
+   "name": "Fish and chips",
+   "wiki": "Fish and chips"
+  },
+  "fact": "It is the only country that does not print its name on its postage stamps.",
+  "hint": "Four nations, red phone boxes and a love of queuing."
+ },
+ "GR": {
+  "aliases": [
+   "hellas",
+   "ellada",
+   "hellenic republic"
+  ],
+  "animal": {
+   "name": "Dolphin",
+   "wiki": "Dolphin",
+   "status": "traditional",
+   "note": "Dolphins leap through ancient myths and Minoan frescoes."
+  },
+  "famous": [
+   "Ancient Olympic Games",
+   "Island hopping",
+   "Myths and philosophers",
+   "Olive oil and feta"
+  ],
+  "landmark": {
+   "name": "Parthenon",
+   "wiki": "Parthenon"
+  },
+  "dish": {
+   "name": "Moussaka",
+   "wiki": "Moussaka"
+  },
+  "fact": "It has around 6,000 islands and islets, but only 227 of them are inhabited.",
+  "hint": "Birthplace of the Olympics, Zeus and thousands of sunny islands."
+ },
+ "HR": {
+  "aliases": [
+   "hrvatska"
+  ],
+  "animal": {
+   "name": "Pine marten",
+   "wiki": "European pine marten",
+   "status": "traditional",
+   "note": "Marten pelts were once used in trade, giving the former kuna currency its name."
+  },
+  "famous": [
+   "Dubrovnik's city walls",
+   "Adriatic islands",
+   "The necktie",
+   "Dalmatian dogs"
+  ],
+  "landmark": {
+   "name": "Plitvice Lakes",
+   "wiki": "Plitvice Lakes National Park"
+  },
+  "dish": {
+   "name": "Štrukli",
+   "wiki": "Zagorski štrukli"
+  },
+  "fact": "The word \"cravat\" comes from a name for its people, whose neck scarves inspired the necktie.",
+  "hint": "Adriatic land that gave the world the necktie and the Dalmatian."
+ },
+ "HU": {
+  "aliases": [
+   "magyarorszag"
+  ],
+  "animal": {
+   "name": "Turul",
+   "wiki": "Turul",
+   "status": "traditional",
+   "note": "This mythical falcon-like bird guides the Magyars in their origin legends."
+  },
+  "famous": [
+   "Thermal baths",
+   "The Rubik's Cube",
+   "Paprika",
+   "Folk music and dance"
+  ],
+  "landmark": {
+   "name": "Hungarian Parliament Building",
+   "wiki": "Hungarian Parliament Building"
+  },
+  "dish": {
+   "name": "Goulash",
+   "wiki": "Goulash"
+  },
+  "fact": "The Rubik's Cube was invented in Budapest in 1974 by architecture teacher Ernő Rubik.",
+  "hint": "Paprika-loving home of thermal baths and a famous twisty puzzle cube."
+ },
+ "IE": {
+  "aliases": [
+   "eire",
+   "republic of ireland"
+  ],
+  "animal": {
+   "name": "Irish hare",
+   "wiki": "Lepus timidus hibernicus",
+   "status": "traditional",
+   "note": "Not legally declared, but this native hare is widely seen as the national animal."
+  },
+  "famous": [
+   "St Patrick's Day",
+   "Traditional music sessions",
+   "Hurling",
+   "Green coastal scenery"
+  ],
+  "landmark": {
+   "name": "Cliffs of Moher",
+   "wiki": "Cliffs of Moher"
+  },
+  "dish": {
+   "name": "Irish stew",
+   "wiki": "Irish stew"
+  },
+  "fact": "It is the only country with a musical instrument, the harp, as its national emblem.",
+  "hint": "Emerald isle of harps, hurling and shamrocks."
+ },
+ "IS": {
+  "aliases": [],
+  "animal": {
+   "name": "Gyrfalcon",
+   "wiki": "Gyrfalcon",
+   "status": "traditional",
+   "note": "The world's largest falcon is the national bird and once featured on the coat of arms."
+  },
+  "famous": [
+   "Volcanoes and glaciers",
+   "Medieval sagas",
+   "Geothermal lagoons",
+   "Northern Lights"
+  ],
+  "landmark": {
+   "name": "Skógafoss",
+   "wiki": "Skógafoss"
+  },
+  "dish": {
+   "name": "Skyr",
+   "wiki": "Skyr"
+  },
+  "fact": "The English word \"geyser\" comes from Geysir, a famous hot spring in the country's southwest.",
+  "hint": "Volcanic island of sagas, puffins and geothermal pools."
+ },
+ "IT": {
+  "aliases": [
+   "italia"
+  ],
+  "animal": {
+   "name": "Italian wolf",
+   "wiki": "Italian wolf",
+   "status": "traditional",
+   "note": "A she-wolf raised Romulus and Remus in the founding legend of Rome."
+  },
+  "famous": [
+   "Pizza and pasta",
+   "Renaissance art",
+   "Venice's canals",
+   "Sports cars"
+  ],
+  "landmark": {
+   "name": "Colosseum",
+   "wiki": "Colosseum"
+  },
+  "dish": {
+   "name": "Pizza",
+   "wiki": "Pizza"
+  },
+  "fact": "It has around 60 UNESCO World Heritage Sites, among the most of any country.",
+  "hint": "Boot-shaped home of gondolas, gelato and Leonardo da Vinci."
+ }
+}

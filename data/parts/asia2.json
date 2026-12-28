@@ -1,0 +1,646 @@
+{
+ "LK": {
+  "aliases": [
+   "ceylon",
+   "srilanka"
+  ],
+  "animal": {
+   "name": "Sri Lankan junglefowl",
+   "wiki": "Sri Lankan junglefowl",
+   "status": "official",
+   "note": "National bird, found only on the island; there is no official national mammal."
+  },
+  "famous": [
+   "Ceylon tea",
+   "True cinnamon",
+   "Blue sapphires",
+   "Wild elephant gatherings"
+  ],
+  "landmark": {
+   "name": "Sigiriya",
+   "wiki": "Sigiriya"
+  },
+  "dish": {
+   "name": "Kottu",
+   "wiki": "Kottu"
+  },
+  "fact": "Anuradhapura's sacred fig is often cited as the oldest tree with a known planting date, traditionally 288 BC.",
+  "hint": "Teardrop-shaped island famous for tea, cinnamon and a lion-pawed rock fortress."
+ },
+ "MV": {
+  "aliases": [
+   "the maldives",
+   "maldive islands"
+  ],
+  "animal": {
+   "name": "Yellowfin tuna",
+   "wiki": "Yellowfin tuna",
+   "status": "traditional",
+   "note": "Listed as the national animal and often called the national fish; tuna is an island staple."
+  },
+  "famous": [
+   "Overwater villas",
+   "Coral atolls",
+   "Manta ray and whale shark dives",
+   "Pole-and-line tuna fishing"
+  ],
+  "landmark": {
+   "name": "Malé Friday Mosque",
+   "wiki": "Malé Friday Mosque"
+  },
+  "dish": {
+   "name": "Mas huni",
+   "wiki": "Mas huni"
+  },
+  "fact": "It is the world's lowest-lying country, with an average ground level of only about 1.5 metres above the sea.",
+  "hint": "Tiny coral islands in the Indian Ocean, loved for overwater villas."
+ },
+ "MM": {
+  "aliases": [
+   "burma"
+  ],
+  "animal": {
+   "name": "Green peafowl",
+   "wiki": "Green peafowl",
+   "status": "traditional",
+   "note": "The dancing peacock was a royal emblem and is still a widely used national symbol."
+  },
+  "famous": [
+   "Temples of Bagan",
+   "Thanaka face paste",
+   "Inle Lake leg-rowers",
+   "Rubies and jade"
+  ],
+  "landmark": {
+   "name": "Shwedagon Pagoda",
+   "wiki": "Shwedagon Pagoda"
+  },
+  "dish": {
+   "name": "Mohinga",
+   "wiki": "Mohinga"
+  },
+  "fact": "More than 2,000 temples and pagodas still stand on the plain of Bagan, built mostly between the 11th and 13th centuries.",
+  "hint": "Golden pagodas, leg-rowing fishermen and a plain of 2,000 temples."
+ },
+ "MN": {
+  "aliases": [],
+  "animal": {
+   "name": "Saker falcon",
+   "wiki": "Saker falcon",
+   "status": "official",
+   "note": "Named national bird in 2012; the wild takhi horse is another cherished national symbol."
+  },
+  "famous": [
+   "Gobi Desert",
+   "Genghis Khan",
+   "Naadam festival",
+   "Nomads and felt gers"
+  ],
+  "landmark": {
+   "name": "Genghis Khan Equestrian Statue",
+   "wiki": "Equestrian statue of Genghis Khan"
+  },
+  "dish": {
+   "name": "Buuz",
+   "wiki": "Buuz"
+  },
+  "fact": "It is the world's most sparsely populated independent country, with only about two people per square kilometre.",
+  "hint": "Nomads, felt tents and wild horses on a vast steppe between two giants."
+ },
+ "MY": {
+  "aliases": [],
+  "animal": {
+   "name": "Malayan tiger",
+   "wiki": "Malayan tiger",
+   "status": "traditional",
+   "note": "Two tigers support the shield on the national coat of arms."
+  },
+  "famous": [
+   "Petronas Towers",
+   "Borneo rainforest",
+   "Street food of Penang",
+   "Batik and wau kites"
+  ],
+  "landmark": {
+   "name": "Mount Kinabalu",
+   "wiki": "Mount Kinabalu"
+  },
+  "dish": {
+   "name": "Nasi lemak",
+   "wiki": "Nasi lemak"
+  },
+  "fact": "Sarawak Chamber in Borneo's Gunung Mulu park is the largest known cave chamber in the world by area.",
+  "hint": "Twin skyscrapers on a peninsula, orangutans across the sea on Borneo."
+ },
+ "NP": {
+  "aliases": [],
+  "animal": {
+   "name": "Cow",
+   "wiki": "Zebu",
+   "status": "official",
+   "note": "Named the national animal in the constitution; cows are sacred to Hindus."
+  },
+  "famous": [
+   "Mount Everest",
+   "Sherpa mountaineers",
+   "Birthplace of the Buddha",
+   "Himalayan trekking"
+  ],
+  "landmark": {
+   "name": "Mount Everest",
+   "wiki": "Mount Everest"
+  },
+  "dish": {
+   "name": "Momo",
+   "wiki": "Momo (food)"
+  },
+  "fact": "Its flag is the only national flag that is not a rectangle or square: two stacked pennants with a moon and a sun.",
+  "hint": "Its flag is two stacked triangles, and its peaks touch the sky."
+ },
+ "OM": {
+  "aliases": [],
+  "animal": {
+   "name": "Arabian oryx",
+   "wiki": "Arabian oryx",
+   "status": "traditional",
+   "note": "Widely regarded as the national animal; reintroduced to the wild here in 1982."
+  },
+  "famous": [
+   "Frankincense",
+   "Wadis and desert forts",
+   "Khanjar daggers",
+   "Turtle beaches at Ras al-Jinz"
+  ],
+  "landmark": {
+   "name": "Sultan Qaboos Grand Mosque",
+   "wiki": "Sultan Qaboos Grand Mosque"
+  },
+  "dish": {
+   "name": "Omani halwa",
+   "wiki": "Halva"
+  },
+  "fact": "Its Hajar Mountains hold one of the world's largest and best-exposed slabs of ancient ocean floor on dry land.",
+  "hint": "A sultanate of frankincense, forts and wadis on the Arabian Sea."
+ },
+ "PK": {
+  "aliases": [],
+  "animal": {
+   "name": "Markhor",
+   "wiki": "Markhor",
+   "status": "official",
+   "note": "A wild mountain goat with spectacular corkscrew horns."
+  },
+  "famous": [
+   "K2 mountain",
+   "Mohenjo-daro ruins",
+   "Hand-stitched footballs",
+   "Colourful truck art"
+  ],
+  "landmark": {
+   "name": "Badshahi Mosque",
+   "wiki": "Badshahi Mosque"
+  },
+  "dish": {
+   "name": "Nihari",
+   "wiki": "Nihari"
+  },
+  "fact": "Five of the world's fourteen mountains above 8,000 metres rise here, including K2, the second highest.",
+  "hint": "Home of K2, dazzling painted trucks and ancient Mohenjo-daro."
+ },
+ "PH": {
+  "aliases": [
+   "the philippines",
+   "philippine islands",
+   "pilipinas"
+  ],
+  "animal": {
+   "name": "Philippine eagle",
+   "wiki": "Philippine eagle",
+   "status": "official",
+   "note": "Declared national bird in 1995; the carabao is the unofficial national animal."
+  },
+  "famous": [
+   "Island beaches of Palawan",
+   "Banaue rice terraces",
+   "Colourful jeepneys",
+   "Karaoke and singing talent"
+  ],
+  "landmark": {
+   "name": "Chocolate Hills",
+   "wiki": "Chocolate Hills"
+  },
+  "dish": {
+   "name": "Adobo",
+   "wiki": "Adobo (Filipino dish)"
+  },
+  "fact": "The yo-yo became a worldwide craze after Pedro Flores, an immigrant from here, began making them in California in 1928.",
+  "hint": "Over 7,600 islands, colourful jeepneys and hills named after chocolate."
+ },
+ "KP": {
+  "aliases": [
+   "dprk",
+   "n korea",
+   "n. korea",
+   "democratic people's republic of korea"
+  ],
+  "animal": {
+   "name": "Pungsan dog",
+   "wiki": "Pungsan dog",
+   "status": "official",
+   "note": "A hardy hunting breed from the northern mountains, named national dog in 2014."
+  },
+  "famous": [
+   "Mount Paektu",
+   "Kumgang mountain scenery",
+   "Cold buckwheat noodles",
+   "Mass gymnastics displays"
+  ],
+  "landmark": {
+   "name": "Mount Paektu",
+   "wiki": "Mount Paektu"
+  },
+  "dish": {
+   "name": "Naengmyeon",
+   "wiki": "Naengmyeon"
+  },
+  "fact": "Mount Paektu's crater lake sits about 2,190 metres above sea level in a volcano that erupted colossally around 946 AD.",
+  "hint": "Cold buckwheat noodles and a sacred volcano topped by Heaven Lake."
+ },
+ "PS": {
+  "aliases": [
+   "state of palestine",
+   "palestinian territories"
+  ],
+  "animal": {
+   "name": "Palestine sunbird",
+   "wiki": "Palestine sunbird",
+   "status": "official",
+   "note": "Adopted as the national bird in 2015; males shimmer blue and green."
+  },
+  "famous": [
+   "Tatreez embroidery",
+   "Olive groves and olive oil",
+   "Ancient city of Jericho",
+   "Nabulsi soap and knafeh"
+  ],
+  "landmark": {
+   "name": "Church of the Nativity",
+   "wiki": "Church of the Nativity"
+  },
+  "dish": {
+   "name": "Musakhan",
+   "wiki": "Musakhan"
+  },
+  "fact": "Jericho lies about 250 metres below sea level and is among the oldest known cities in the world.",
+  "hint": "Olive groves, tatreez embroidery and the ancient city of Jericho."
+ },
+ "QA": {
+  "aliases": [],
+  "animal": {
+   "name": "Arabian oryx",
+   "wiki": "Arabian oryx",
+   "status": "traditional",
+   "note": "Widely regarded as the national animal; it inspired the 2006 Asian Games mascot, Orry."
+  },
+  "famous": [
+   "2022 FIFA World Cup",
+   "Pearl diving heritage",
+   "Falconry",
+   "Futuristic Doha skyline"
+  ],
+  "landmark": {
+   "name": "Museum of Islamic Art",
+   "wiki": "Museum of Islamic Art, Doha"
+  },
+  "dish": {
+   "name": "Machboos",
+   "wiki": "Kabsa"
+  },
+  "fact": "In 2022 it became the first country in the Middle East to host the FIFA men's World Cup.",
+  "hint": "A thumb-shaped Gulf peninsula that hosted football's 2022 World Cup."
+ },
+ "SA": {
+  "aliases": [
+   "ksa",
+   "kingdom of saudi arabia",
+   "saudi"
+  ],
+  "animal": {
+   "name": "Arabian camel",
+   "wiki": "Dromedary",
+   "status": "traditional",
+   "note": "Prized for centuries of desert travel and celebrated at a huge annual camel festival."
+  },
+  "famous": [
+   "Mecca and Medina",
+   "Rock-cut tombs of Hegra",
+   "Rub al Khali desert",
+   "Dates and Arabic coffee"
+  ],
+  "landmark": {
+   "name": "AlUla",
+   "wiki": "Al-Ula"
+  },
+  "dish": {
+   "name": "Kabsa",
+   "wiki": "Kabsa"
+  },
+  "fact": "It is the largest country in the world without a permanent natural river.",
+  "hint": "A vast desert kingdom, home to Mecca and the Empty Quarter."
+ },
+ "SG": {
+  "aliases": [
+   "sg",
+   "lion city"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The lion head is an official symbol; the name comes from Sanskrit for \"lion city\"."
+  },
+  "famous": [
+   "Merlion",
+   "Gardens by the Bay",
+   "Hawker centre food",
+   "Changi Airport"
+  ],
+  "landmark": {
+   "name": "Marina Bay Sands",
+   "wiki": "Marina Bay Sands"
+  },
+  "dish": {
+   "name": "Chilli crab",
+   "wiki": "Chilli crab"
+  },
+  "fact": "Its Jewel Changi Airport houses the world's tallest indoor waterfall, the 40-metre Rain Vortex.",
+  "hint": "A garden city-state with a Merlion and a waterfall inside its airport."
+ },
+ "SY": {
+  "aliases": [
+   "syrian arab republic"
+  ],
+  "animal": {
+   "name": "Golden hamster",
+   "wiki": "Golden hamster",
+   "status": "associated",
+   "note": "No confirmed national animal; this wild native comes from the plains around Aleppo."
+  },
+  "famous": [
+   "Ancient ruins of Palmyra",
+   "Old City of Damascus",
+   "Aleppo laurel soap",
+   "Damask fabric"
+  ],
+  "landmark": {
+   "name": "Palmyra",
+   "wiki": "Palmyra"
+  },
+  "dish": {
+   "name": "Muhammara",
+   "wiki": "Muhammara"
+  },
+  "fact": "Clay tablets found at Ugarit preserve one of the oldest known written songs, a hymn from about 1400 BC.",
+  "hint": "Palmyra's columns, laurel soap and the original home of pet hamsters."
+ },
+ "TH": {
+  "aliases": [
+   "siam"
+  ],
+  "animal": {
+   "name": "Asian elephant",
+   "wiki": "Asian elephant",
+   "status": "official",
+   "note": "Declared a national symbol by the government in 2001."
+  },
+  "famous": [
+   "Ornate Buddhist temples",
+   "Island beaches",
+   "Muay Thai",
+   "Floating markets"
+  ],
+  "landmark": {
+   "name": "Wat Arun",
+   "wiki": "Wat Arun"
+  },
+  "dish": {
+   "name": "Pad thai",
+   "wiki": "Pad thai"
+  },
+  "fact": "Bangkok's full ceremonial name has 168 letters in Latin script, a world record for a place name.",
+  "hint": "Elephants, floating markets and a famous kick-boxing art."
+ },
+ "TJ": {
+  "aliases": [],
+  "animal": {
+   "name": "Marco Polo sheep",
+   "wiki": "Marco Polo sheep",
+   "status": "associated",
+   "note": "No confirmed national animal; these giant-horned sheep roam the high Pamirs."
+  },
+  "famous": [
+   "Pamir Highway",
+   "Turquoise mountain lakes",
+   "Bright atlas and adras silk",
+   "Persian poetry tradition"
+  ],
+  "landmark": {
+   "name": "Iskanderkul",
+   "wiki": "Iskanderkul"
+  },
+  "dish": {
+   "name": "Qurutob",
+   "wiki": "Qurutob"
+  },
+  "fact": "Mountains cover more than 90 percent of the country, and about half of it lies above 3,000 metres.",
+  "hint": "Central Asian land of the Pamir Highway where a Persian tongue is spoken."
+ },
+ "TM": {
+  "aliases": [],
+  "animal": {
+   "name": "Akhal-Teke horse",
+   "wiki": "Akhal-Teke",
+   "status": "traditional",
+   "note": "This shimmering golden horse appears at the centre of the state emblem."
+  },
+  "famous": [
+   "Akhal-Teke horses",
+   "Handwoven carpets",
+   "Darvaza gas crater",
+   "Ancient city of Merv"
+  ],
+  "landmark": {
+   "name": "Darvaza gas crater",
+   "wiki": "Darvaza gas crater"
+  },
+  "dish": {
+   "name": "Chal (fermented camel milk)",
+   "wiki": "Chal"
+  },
+  "fact": "Its capital holds a Guinness record for its density of white marble-clad buildings: 543 were counted in 2013.",
+  "hint": "Golden horses, carpets on the flag and a fiery crater in the Karakum."
+ },
+ "TL": {
+  "aliases": [
+   "east timor",
+   "timor",
+   "timor leste"
+  ],
+  "animal": {
+   "name": "Saltwater crocodile",
+   "wiki": "Saltwater crocodile",
+   "status": "traditional",
+   "note": "Legend says the island was formed from a kindly crocodile, still called \"grandfather\"."
+  },
+  "famous": [
+   "Coral reef diving",
+   "Highland organic coffee",
+   "Handwoven tais cloth",
+   "Whale and dolphin watching"
+  ],
+  "landmark": {
+   "name": "Cristo Rei of Dili",
+   "wiki": "Cristo Rei of Dili"
+  },
+  "dish": {
+   "name": "Katupa",
+   "wiki": "Ketupat"
+  },
+  "fact": "It became the first new sovereign state of the 21st century on 20 May 2002.",
+  "hint": "Half an island shaped like a crocodile, where Portuguese is official."
+ },
+ "TR": {
+  "aliases": [
+   "turkey",
+   "turkiye"
+  ],
+  "animal": {
+   "name": "Grey wolf",
+   "wiki": "Wolf",
+   "status": "traditional",
+   "note": "The she-wolf Asena guides the people in old Turkic legend."
+  },
+  "famous": [
+   "Hot-air balloons of Cappadocia",
+   "Hagia Sophia",
+   "Grand Bazaar",
+   "Turkish coffee and baklava"
+  ],
+  "landmark": {
+   "name": "Hagia Sophia",
+   "wiki": "Hagia Sophia"
+  },
+  "dish": {
+   "name": "İskender kebab",
+   "wiki": "İskender kebap"
+  },
+  "fact": "Göbekli Tepe's carved stone pillars are over 11,000 years old, thousands of years older than Stonehenge.",
+  "hint": "Balloons over fairy chimneys, and a great city on two continents."
+ },
+ "TW": {
+  "aliases": [
+   "formosa",
+   "republic of china",
+   "chinese taipei"
+  ],
+  "animal": {
+   "name": "Formosan black bear",
+   "wiki": "Formosan black bear",
+   "status": "traditional",
+   "note": "Voted the island's most representative wild animal in 2001; look for the white V."
+  },
+  "famous": [
+   "Bubble tea",
+   "Night markets",
+   "Taipei 101",
+   "Semiconductor chips"
+  ],
+  "landmark": {
+   "name": "Taroko Gorge",
+   "wiki": "Taroko National Park"
+  },
+  "dish": {
+   "name": "Bubble tea",
+   "wiki": "Bubble tea"
+  },
+  "fact": "A 660-tonne golden steel ball hangs inside Taipei 101 to steady the skyscraper in typhoons and earthquakes.",
+  "hint": "Island birthplace of bubble tea, with buzzing night markets."
+ },
+ "UZ": {
+  "aliases": [],
+  "animal": {
+   "name": "Bukhara deer",
+   "wiki": "Bactrian deer",
+   "status": "associated",
+   "note": "No confirmed national animal; this rare native deer lives in river forests."
+  },
+  "famous": [
+   "Silk Road city of Samarkand",
+   "Blue-tiled madrasas",
+   "Ikat silk",
+   "Tashkent metro stations"
+  ],
+  "landmark": {
+   "name": "Registan",
+   "wiki": "Registan"
+  },
+  "dish": {
+   "name": "Plov",
+   "wiki": "Uzbek plov"
+  },
+  "fact": "It is one of only two doubly landlocked countries: you must cross at least two borders to reach an ocean.",
+  "hint": "Blue-domed Silk Road cities: Samarkand, Bukhara and Khiva."
+ },
+ "VN": {
+  "aliases": [
+   "viet nam"
+  ],
+  "animal": {
+   "name": "Water buffalo",
+   "wiki": "Water buffalo",
+   "status": "traditional",
+   "note": "An unofficial national animal, honoured for its role in rice farming."
+  },
+  "famous": [
+   "Ha Long Bay",
+   "Conical nón lá hats",
+   "Lantern-lit Hoi An",
+   "Robusta and egg coffee"
+  ],
+  "landmark": {
+   "name": "Hạ Long Bay",
+   "wiki": "Hạ Long Bay"
+  },
+  "dish": {
+   "name": "Pho",
+   "wiki": "Pho"
+  },
+  "fact": "Son Doong, the world's largest known cave passage by volume, has its own jungle, river and clouds.",
+  "hint": "Conical hats, steaming noodle soup and a bay of limestone islands."
+ },
+ "YE": {
+  "aliases": [],
+  "animal": {
+   "name": "Arabian leopard",
+   "wiki": "Arabian leopard",
+   "status": "official",
+   "note": "Named national animal by the cabinet in the late 2000s; critically endangered."
+  },
+  "famous": [
+   "Socotra dragon blood trees",
+   "Mocha coffee heritage",
+   "Tower houses of Old Sanaa",
+   "Sidr honey"
+  ],
+  "landmark": {
+   "name": "Shibam",
+   "wiki": "Shibam"
+  },
+  "dish": {
+   "name": "Saltah",
+   "wiki": "Saltah"
+  },
+  "fact": "More than a third of the plant species on its island of Socotra grow nowhere else on Earth.",
+  "hint": "Umbrella-shaped dragon blood trees and mud-brick skyscrapers."
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "XK": {
+  "aliases": [
+   "kosova",
+   "republic of kosovo"
+  ],
+  "animal": {
+   "name": "Brown bear",
+   "wiki": "Brown bear",
+   "status": "associated",
+   "note": "No national animal; rescued brown bears roam a forest sanctuary near Pristina."
+  },
+  "famous": [
+   "Mirusha Waterfalls",
+   "NEWBORN monument",
+   "Olympic judo champions",
+   "Macchiato coffee culture"
+  ],
+  "landmark": {
+   "name": "Prizren old town",
+   "wiki": "Prizren"
+  },
+  "dish": {
+   "name": "Flia",
+   "wiki": "Flia"
+  },
+  "fact": "Its National Library in Pristina is crowned with more than 70 white domes and wrapped in a metal net.",
+  "hint": "Balkan land whose capital has a giant NEWBORN sign and a library covered in white domes"
+ },
+ "LI": {
+  "aliases": [
+   "principality of liechtenstein"
+  ],
+  "animal": {
+   "name": "Golden eagle",
+   "wiki": "Golden eagle",
+   "status": "associated",
+   "note": "No national animal; golden eagles soar over the Alpine peaks above the Rhine valley."
+  },
+  "famous": [
+   "Vaduz Castle",
+   "Collectable postage stamps",
+   "Malbun ski resort",
+   "Hiking the whole country"
+  ],
+  "landmark": {
+   "name": "Vaduz Castle",
+   "wiki": "Vaduz Castle"
+  },
+  "dish": {
+   "name": "Käsknöpfle",
+   "wiki": "Käsespätzle"
+  },
+  "fact": "It is one of only two doubly landlocked countries: every neighbour is landlocked too. The other is Uzbekistan.",
+  "hint": "Tiny Alpine principality tucked between Switzerland and Austria"
+ },
+ "LT": {
+  "aliases": [
+   "lietuva",
+   "republic of lithuania"
+  ],
+  "animal": {
+   "name": "White stork",
+   "wiki": "White stork",
+   "status": "traditional",
+   "note": "The national bird; storks nesting by a home are said to bring good luck."
+  },
+  "famous": [
+   "Basketball",
+   "Baltic amber",
+   "Hill of Crosses",
+   "Curonian Spit sand dunes"
+  ],
+  "landmark": {
+   "name": "Trakai Island Castle",
+   "wiki": "Trakai Island Castle"
+  },
+  "dish": {
+   "name": "Cepelinai",
+   "wiki": "Cepelinai"
+  },
+  "fact": "Its language is one of just two living Baltic languages and keeps very ancient Indo-European features.",
+  "hint": "Southernmost Baltic state, mad about basketball and airship-shaped dumplings"
+ },
+ "LU": {
+  "aliases": [
+   "luxemburg",
+   "letzebuerg",
+   "grand duchy of luxembourg"
+  ],
+  "animal": {
+   "name": "Goldcrest",
+   "wiki": "Goldcrest",
+   "status": "traditional",
+   "note": "The unofficial national bird is one of Europe's smallest, at about 6 grams."
+  },
+  "famous": [
+   "Free public transport",
+   "Bock Casemates tunnels",
+   "Moselle Valley wines",
+   "Fairy-tale castles"
+  ],
+  "landmark": {
+   "name": "Vianden Castle",
+   "wiki": "Vianden Castle"
+  },
+  "dish": {
+   "name": "Judd mat Gaardebounen",
+   "wiki": "Judd mat Gaardebounen"
+  },
+  "fact": "In 2020 it became the first country to make buses, trams and standard-class trains free nationwide.",
+  "hint": "The world's only grand duchy, where buses, trams and trains are free"
+ },
+ "LV": {
+  "aliases": [
+   "latvija",
+   "republic of latvia"
+  ],
+  "animal": {
+   "name": "White wagtail",
+   "wiki": "White wagtail",
+   "status": "traditional",
+   "note": "The tail-bobbing wagtail was chosen as national bird in 1960."
+  },
+  "famous": [
+   "Riga's Art Nouveau buildings",
+   "Song and Dance Festival",
+   "Jūrmala's sandy beach",
+   "Midsummer Jāņi bonfires"
+  ],
+  "landmark": {
+   "name": "House of the Blackheads",
+   "wiki": "House of the Blackheads (Riga)"
+  },
+  "dish": {
+   "name": "Sklandrausis",
+   "wiki": "Sklandrausis"
+  },
+  "fact": "Ventas Rumba in Kuldīga is often called Europe's widest waterfall: about 249 m wide but only around 2 m high.",
+  "hint": "Middle Baltic state with a capital full of Art Nouveau faces"
+ },
+ "MC": {
+  "aliases": [
+   "principality of monaco"
+  ],
+  "animal": {
+   "name": "European hedgehog",
+   "wiki": "European hedgehog",
+   "status": "associated",
+   "note": "Often listed as the national animal, but no official source confirms it."
+  },
+  "famous": [
+   "Formula One Grand Prix",
+   "Monte Carlo Casino",
+   "Superyacht harbour",
+   "Oceanographic Museum"
+  ],
+  "landmark": {
+   "name": "Monte Carlo Casino",
+   "wiki": "Monte Carlo Casino"
+  },
+  "dish": {
+   "name": "Barbajuan",
+   "wiki": "Barbajuan"
+  },
+  "fact": "The whole country covers about 2 square km, making it smaller than New York's Central Park.",
+  "hint": "Glitzy Riviera microstate where racing cars roar through the streets"
+ },
+ "MD": {
+  "aliases": [
+   "republic of moldova",
+   "moldavia"
+  ],
+  "animal": {
+   "name": "Aurochs",
+   "wiki": "Aurochs",
+   "status": "traditional",
+   "note": "The head of this extinct wild ox appears on the coat of arms."
+  },
+  "famous": [
+   "Vast underground wine cellars",
+   "Orheiul Vechi cave monastery",
+   "Soroca Fortress",
+   "Mărțișor spring charms"
+  ],
+  "landmark": {
+   "name": "Orheiul Vechi",
+   "wiki": "Old Orhei"
+  },
+  "dish": {
+   "name": "Mămăligă",
+   "wiki": "Mămăligă"
+  },
+  "fact": "Its Mileștii Mici winery holds a Guinness World Record for the largest wine collection, with over 1.5 million bottles.",
+  "hint": "Landlocked land between two rivers, with underground wine cities"
+ },
+ "MK": {
+  "aliases": [
+   "macedonia",
+   "republic of north macedonia",
+   "fyrom",
+   "severna makedonija"
+  ],
+  "animal": {
+   "name": "Balkan lynx",
+   "wiki": "Balkan lynx",
+   "status": "traditional",
+   "note": "This rare cat is a national symbol and appears on the 5-denar coin."
+  },
+  "famous": [
+   "Lake Ohrid",
+   "Mother Teresa's birthplace",
+   "Matka Canyon",
+   "Ajvar pepper spread"
+  ],
+  "landmark": {
+   "name": "Church of St. John at Kaneo",
+   "wiki": "Church of St. John at Kaneo"
+  },
+  "dish": {
+   "name": "Tavče gravče",
+   "wiki": "Tavče gravče"
+  },
+  "fact": "Lake Ohrid is over a million years old and home to more than 200 species found nowhere else.",
+  "hint": "Balkan state sharing an ancient lake with Albania; Mother Teresa's birthplace"
+ },
+ "MT": {
+  "aliases": [
+   "republic of malta"
+  ],
+  "animal": {
+   "name": "Blue rock thrush",
+   "wiki": "Blue rock thrush",
+   "status": "traditional",
+   "note": "Known as il-Merill, it was chosen as the national bird in 1971."
+  },
+  "famous": [
+   "Baroque Valletta",
+   "Comino's Blue Lagoon",
+   "Megalithic temples",
+   "Colourful luzzu boats"
+  ],
+  "landmark": {
+   "name": "Ġgantija",
+   "wiki": "Ġgantija"
+  },
+  "dish": {
+   "name": "Pastizz",
+   "wiki": "Pastizz"
+  },
+  "fact": "The Ġgantija temples on Gozo were built around 3600 BC, about a thousand years before the pyramids of Giza.",
+  "hint": "Mediterranean island trio whose temples are older than the pyramids"
+ },
+ "ME": {
+  "aliases": [
+   "crna gora"
+  ],
+  "animal": {
+   "name": "Dalmatian pelican",
+   "wiki": "Dalmatian pelican",
+   "status": "associated",
+   "note": "No national animal is declared; this giant bird is the star of Lake Skadar."
+  },
+  "famous": [
+   "Bay of Kotor",
+   "Durmitor National Park",
+   "Tara River Canyon",
+   "Sveti Stefan islet"
+  ],
+  "landmark": {
+   "name": "Sveti Stefan",
+   "wiki": "Sveti Stefan"
+  },
+  "dish": {
+   "name": "Njeguški pršut",
+   "wiki": "Njeguški pršut"
+  },
+  "fact": "The village of Brezna hosts a playful lying-down contest; the 2023 edition lasted 50 days.",
+  "hint": "Adriatic land of a fjord-like bay, whose name means dark peak"
+ },
+ "NL": {
+  "aliases": [
+   "holland",
+   "nederland",
+   "the netherlands"
+  ],
+  "animal": {
+   "name": "Lion",
+   "wiki": "Lion",
+   "status": "traditional",
+   "note": "The heraldic lion stands on the royal arms and football shirts."
+  },
+  "famous": [
+   "Tulip fields",
+   "Windmills",
+   "Canals and cycling",
+   "Van Gogh and Rembrandt"
+  ],
+  "landmark": {
+   "name": "Kinderdijk",
+   "wiki": "Kinderdijk"
+  },
+  "dish": {
+   "name": "Stroopwafel",
+   "wiki": "Stroopwafel"
+  },
+  "fact": "It has more bicycles than people: over 20 million bikes for about 18 million residents.",
+  "hint": "Flat, bike-loving land of tulips where much ground lies below the sea"
+ },
+ "NO": {
+  "aliases": [
+   "norge",
+   "noreg",
+   "kingdom of norway"
+  ],
+  "animal": {
+   "name": "Moose",
+   "wiki": "Moose",
+   "status": "traditional",
+   "note": "Known as the elk in Europe, it is popularly called the King of the Forest."
+  },
+  "famous": [
+   "Dramatic fjords",
+   "Northern lights",
+   "Viking ships",
+   "Cross-country skiing"
+  ],
+  "landmark": {
+   "name": "Geirangerfjord",
+   "wiki": "Geirangerfjord"
+  },
+  "dish": {
+   "name": "Fårikål",
+   "wiki": "Fårikål"
+  },
+  "fact": "Its King's Guard has a king penguin mascot, Sir Nils Olav, who lives at Edinburgh Zoo and holds a knighthood.",
+  "hint": "Long Nordic coast of deep fjords, Viking ships and midnight sun"
+ },
+ "PL": {
+  "aliases": [
+   "polska",
+   "republic of poland"
+  ],
+  "animal": {
+   "name": "White-tailed eagle",
+   "wiki": "White-tailed eagle",
+   "status": "traditional",
+   "note": "Widely linked to the crowned white eagle on the national coat of arms."
+  },
+  "famous": [
+   "Pierogi dumplings",
+   "Chopin's piano music",
+   "Wieliczka Salt Mine",
+   "Białowieża Forest bison"
+  ],
+  "landmark": {
+   "name": "Malbork Castle",
+   "wiki": "Malbork Castle"
+  },
+  "dish": {
+   "name": "Pierogi",
+   "wiki": "Pierogi"
+  },
+  "fact": "Malbork Castle is the largest castle in the world by land area, and it is built mostly of brick.",
+  "hint": "Birthplace of Chopin and Copernicus, and home of a chapel carved from salt"
+ },
+ "PT": {
+  "aliases": [
+   "portuguese republic"
+  ],
+  "animal": {
+   "name": "Rooster of Barcelos",
+   "wiki": "Rooster of Barcelos",
+   "status": "traditional",
+   "note": "A folk-tale rooster that crowed to save an innocent man, now a national emblem."
+  },
+  "famous": [
+   "Fado music",
+   "Azulejo tiles",
+   "Cork forests",
+   "Big-wave surfing at Nazaré"
+  ],
+  "landmark": {
+   "name": "Belém Tower",
+   "wiki": "Belém Tower"
+  },
+  "dish": {
+   "name": "Pastel de nata",
+   "wiki": "Pastel de nata"
+  },
+  "fact": "Livraria Bertrand in Lisbon opened in 1732 and is the world's oldest bookshop still in business.",
+  "hint": "Atlantic nation of blue tiles, cork oaks, fado songs and custard tarts"
+ },
+ "RO": {
+  "aliases": [
+   "rumania",
+   "românia"
+  ],
+  "animal": {
+   "name": "Eurasian lynx",
+   "wiki": "Eurasian lynx",
+   "status": "traditional",
+   "note": "Usually named the national animal; its stronghold is the Carpathian forests."
+  },
+  "famous": [
+   "Transylvania's castles",
+   "Danube Delta wildlife",
+   "Painted monasteries",
+   "Transfăgărășan mountain road"
+  ],
+  "landmark": {
+   "name": "Bran Castle",
+   "wiki": "Bran Castle"
+  },
+  "dish": {
+   "name": "Cozonac",
+   "wiki": "Cozonac"
+  },
+  "fact": "The Palace of the Parliament in Bucharest is the heaviest building in the world, at about 4 million tonnes.",
+  "hint": "Carpathian land of Transylvania, painted monasteries and a huge river delta"
+ },
+ "RU": {
+  "aliases": [
+   "russian federation",
+   "rossiya"
+  ],
+  "animal": {
+   "name": "Brown bear",
+   "wiki": "Brown bear",
+   "status": "traditional",
+   "note": "The bear has long been a popular symbol, though the state emblem is a two-headed eagle."
+  },
+  "famous": [
+   "Ballet",
+   "Trans-Siberian Railway",
+   "Matryoshka nesting dolls",
+   "Lake Baikal"
+  ],
+  "landmark": {
+   "name": "Saint Basil's Cathedral",
+   "wiki": "Saint Basil's Cathedral"
+  },
+  "dish": {
+   "name": "Pelmeni",
+   "wiki": "Pelmeni"
+  },
+  "fact": "Lake Baikal in Siberia is the deepest lake on Earth and holds about a fifth of its unfrozen fresh surface water.",
+  "hint": "Spans 11 time zones, from the Baltic Sea to the Pacific Ocean"
+ },
+ "SM": {
+  "aliases": [
+   "republic of san marino"
+  ],
+  "animal": {
+   "name": "Peregrine falcon",
+   "wiki": "Peregrine falcon",
+   "status": "associated",
+   "note": "No national animal; peregrines nest on the cliffs of Monte Titano."
+  },
+  "famous": [
+   "Three Towers of Monte Titano",
+   "Collectable stamps and coins",
+   "Medieval crossbow contests",
+   "Hilltop old town"
+  ],
+  "landmark": {
+   "name": "Guaita",
+   "wiki": "Guaita"
+  },
+  "dish": {
+   "name": "Torta Tre Monti",
+   "wiki": "Torta Tre Monti"
+  },
+  "fact": "It has two heads of state at once, the Captains Regent, and swaps them every six months.",
+  "hint": "Tiny mountaintop republic with three towers, completely surrounded by Italy"
+ },
+ "RS": {
+  "aliases": [
+   "srbija",
+   "republic of serbia"
+  ],
+  "animal": {
+   "name": "Grey wolf",
+   "wiki": "Wolf",
+   "status": "traditional",
+   "note": "A folklore hero; Vuk, meaning wolf, is a very popular boy's name."
+  },
+  "famous": [
+   "Raspberries",
+   "Guča Trumpet Festival",
+   "Novak Djokovic",
+   "Roman emperors' birthplaces"
+  ],
+  "landmark": {
+   "name": "Church of Saint Sava",
+   "wiki": "Church of Saint Sava"
+  },
+  "dish": {
+   "name": "Pljeskavica",
+   "wiki": "Pljeskavica"
+  },
+  "fact": "The word 'vampire' reached English, via German and French, most likely from Serbian.",
+  "hint": "Landlocked Balkan home of brass bands, raspberries and Novak Djokovic"
+ },
+ "SK": {
+  "aliases": [
+   "slovak republic",
+   "slovensko"
+  ],
+  "animal": {
+   "name": "Tatra chamois",
+   "wiki": "Tatra chamois",
+   "status": "associated",
+   "note": "No national animal; this rare goat-antelope is the symbol of the High Tatras."
+  },
+  "famous": [
+   "High Tatras mountains",
+   "Hundreds of castles",
+   "Caves of the Slovak Karst",
+   "Wooden churches"
+  ],
+  "landmark": {
+   "name": "Bojnice Castle",
+   "wiki": "Bojnice Castle"
+  },
+  "dish": {
+   "name": "Bryndzové halušky",
+   "wiki": "Bryndzové halušky"
+  },
+  "fact": "Bratislava is the only national capital that borders two other countries: Austria and Hungary.",
+  "hint": "High Tatras country, once joined with its Czech neighbour"
+ },
+ "SI": {
+  "aliases": [
+   "slovenija",
+   "republic of slovenia"
+  ],
+  "animal": {
+   "name": "Lipizzaner horse",
+   "wiki": "Lipizzan",
+   "status": "associated",
+   "note": "No official national animal; the famous white horses are named after Lipica."
+  },
+  "famous": [
+   "Lake Bled",
+   "Postojna Cave",
+   "Cave-dwelling olms",
+   "Beekeeping"
+  ],
+  "landmark": {
+   "name": "Lake Bled",
+   "wiki": "Lake Bled"
+  },
+  "dish": {
+   "name": "Potica",
+   "wiki": "Potica"
+  },
+  "fact": "A grapevine in Maribor is over 400 years old and is recognised as the world's oldest vine still bearing fruit.",
+  "hint": "Small Alpine land with an island church on a lake and 'baby dragons' in its caves"
+ },
+ "SE": {
+  "aliases": [
+   "sverige",
+   "kingdom of sweden"
+  ],
+  "animal": {
+   "name": "Moose",
+   "wiki": "Moose",
+   "status": "traditional",
+   "note": "Called älg, the King of the Forest is a favourite unofficial symbol."
+  },
+  "famous": [
+   "ABBA",
+   "Flat-pack furniture",
+   "Nobel Prizes",
+   "The Icehotel"
+  ],
+  "landmark": {
+   "name": "Vasa warship",
+   "wiki": "Vasa (ship)"
+  },
+  "dish": {
+   "name": "Kanelbulle (cinnamon bun)",
+   "wiki": "Cinnamon roll"
+  },
+  "fact": "It has more islands than any other country, with roughly 267,000 of them, most uninhabited.",
+  "hint": "Nordic home of ABBA, the Nobel Prize and flat-pack furniture"
+ },
+ "UA": {
+  "aliases": [
+   "ukraina"
+  ],
+  "animal": {
+   "name": "White stork",
+   "wiki": "White stork",
+   "status": "traditional",
+   "note": "Not legally declared, but storks are a beloved sign of home, family and luck."
+  },
+  "famous": [
+   "Sunflower fields",
+   "Pysanky decorated eggs",
+   "Vyshyvanka embroidery",
+   "Carpathian Mountains"
+  ],
+  "landmark": {
+   "name": "Saint Sophia Cathedral",
+   "wiki": "Saint Sophia Cathedral, Kyiv"
+  },
+  "dish": {
+   "name": "Borscht",
+   "wiki": "Borscht"
+  },
+  "fact": "The Christmas favourite 'Carol of the Bells' began as 'Shchedryk', a Ukrainian New Year song by Mykola Leontovych.",
+  "hint": "Land of sunflower fields, painted eggs and beetroot borscht"
+ },
+ "VA": {
+  "aliases": [
+   "vatican",
+   "holy see",
+   "the vatican",
+   "vatican city state"
+  ],
+  "animal": {
+   "name": "Yellow-legged gull",
+   "wiki": "Yellow-legged gull",
+   "status": "associated",
+   "note": "No national animal; gulls are familiar visitors to St. Peter's Square."
+  },
+  "famous": [
+   "Sistine Chapel ceiling",
+   "Swiss Guard uniforms",
+   "St. Peter's Basilica",
+   "Vatican Museums"
+  ],
+  "landmark": {
+   "name": "St. Peter's Basilica",
+   "wiki": "St. Peter's Basilica"
+  },
+  "dish": {
+   "name": "Fettuccine alla papalina",
+   "wiki": "Fettuccine"
+  },
+  "fact": "It is the smallest country in the world, and the only one whose entire territory is a UNESCO World Heritage Site.",
+  "hint": "World's smallest state, guarded by soldiers in striped uniforms"
+ }
+}

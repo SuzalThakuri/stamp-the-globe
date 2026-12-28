@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stamp the Globe</title>
+<meta name="description" content="Name every country you can on a living 3D Earth, and collect a stamp for each one.">
+<meta name="theme-color" content="#050b1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23f4f7fb'/><circle cx='16' cy='16' r='10' fill='%232f55d4'/><path d='M8 14q8-6 16 2' stroke='%23f2a51e' stroke-width='4' fill='none'/></svg>">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-mode="loading">
+<div id="globe" aria-hidden="true"></div>
+
+<div id="loading" role="status"><p>Unrolling the map</p><progress id="load" max="1" value="0"></progress></div>
+
+<main id="home" hidden>
+  <header>
+    <h1>Stamp the Globe</h1>
+    <p>Pick a stamp, then type every country you know. The number is how many there are to find. Each one you name rises from the Earth wearing its flag.</p>
+  </header>
+  <nav id="sections" aria-label="Choose a part of the world"></nav>
+  <div class="home-extras">
+    <label class="check"><input type="checkbox" id="relaxed"> Play without a clock</label>
+    <button class="plain" id="explore">Just explore the globe</button>
+    <small>Earth imagery by NASA and <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, adapted</small>
+  </div>
+</main>
+
+<section id="play" hidden aria-label="Game">
+  <header id="hud">
+    <button class="plain" id="leave">Leave</button>
+    <h2 id="hud-title"></h2>
+    <div id="hud-count" aria-live="off"></div>
+    <div id="hud-time" role="timer"></div>
+    <div id="hud-score"></div>
+  </header>
+  <div id="album" role="group" aria-label="Stamp album"></div>
+  <form id="answer" autocomplete="off">
+    <label for="guess" id="guess-label">Name a country</label>
+    <div class="row">
+      <input id="guess" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" enterkeyhint="go" maxlength="60" placeholder="Type a country">
+      <button type="button" class="plain" id="hint">Give me a hint</button>
+      <button type="button" class="plain" id="finish">End round</button>
+    </div>
+    <p id="say" role="status"></p>
+  </form>
+  <button class="plain" id="back" hidden>Back to results</button>
+  <div id="zoom" role="group" aria-label="Map controls"><button class="plain" id="zoom-in" aria-label="Zoom in">+</button><button class="plain" id="zoom-out" aria-label="Zoom out">−</button><button class="plain" id="recentre">Recentre</button></div>
+  <button id="drop" hidden></button>
+</section>
+
+<section id="result" hidden aria-labelledby="result-title">
+  <div id="prize"></div>
+  <h2 id="result-title" tabindex="-1"></h2>
+  <p id="result-text"></p>
+  <div class="row"><button class="solid" id="again">Play again</button><button class="plain" id="look">See what you missed</button><button class="plain" id="other">Choose another section</button></div>
+</section>
+
+<aside id="card" hidden aria-labelledby="card-name"></aside>
+<div id="tip" hidden aria-hidden="true"></div>
+<button class="plain" id="mute">Sound on</button>
+<noscript>This game needs JavaScript and WebGL.</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
